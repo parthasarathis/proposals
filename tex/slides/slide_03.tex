@@ -1,0 +1,61 @@
+\documentclass[landscape,a4paper,10pt]{article}
+\input{../slide_preamble.tex}
+
+\begin{document}
+\slideheader{Details of Technology/Product/Prototype}
+\vspace*{0.1cm}
+\begin{minipage}[t]{0.50\textwidth}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.2cm}
+      {\large \color{ihfcblue} \textbf{TRL 5 Status \& Core Pillars}}\\[0.2cm]
+      \normalsize
+      \textbf{TRL Status:} \textbf{TRL 5} (Validated hardware node prototype streaming encrypted telemetry to Vishvasya NBF Lite).\\[0.25cm]
+      \textbf{Four Technical Innovation Pillars:}
+      \begin{itemize}[leftmargin=1.2em,itemsep=0.35em]
+        \item \textbf{Indigenous Silicon Hardware:} RP2040 MCU + ATECC608B HSM crypto-element + multi-RF modules.
+        \item \textbf{Tri-Protocol Stack:} LoRaWAN (15 km), nRF24 mesh, Private 5G URLLC ($<1$ ms latency).
+        \item \textbf{Vishvasya NBF Lite:} Hyperledger Fabric chaincode (\texttt{pico2w\_sensor\_cc}) for immutable auditing.
+        \item \textbf{Enterprise DApp:} Real-time React + Socket.IO live streaming dashboard.
+      \end{itemize}
+      \vspace*{0.2cm}
+    \end{minipage}
+  }
+  \vspace*{0.3cm}
+  
+  \fcolorbox{ihfcred}{white}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.2cm}
+      {\large \color{ihfcred} \textbf{Patent \& Funding Summary}}\\[0.2cm]
+      \normalsize
+      \textbf{Status of Patent:} Applied / Draft Pending \quad|\quad \textbf{Patent Office:} IPO India\\[0.15cm]
+      \textbf{Application Domain:} Smart Manufacturing, AI Inspection \& Industry 5.0\\[0.15cm]
+      \textbf{Funding Received:} INR 0 (100\% Self-Funded R\&D for TRL 5 validation).
+      \vspace*{0.2cm}
+    \end{minipage}
+  }
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.47\textwidth}
+  \begin{center}
+    \fcolorbox{boxborder}{white}{
+      \begin{minipage}{0.95\textwidth}
+        \vspace*{0.12cm}
+        \centering
+        {\small \color{ihfcblue} \textbf{Hardware Node Prototype (RP2040 + ATECC608B HSM)}}\\[0.1cm]
+        \includegraphics[width=0.96\textwidth,height=5.2cm,keepaspectratio]{assets/img/indigenous_wsn_pcb_node.png}
+        \vspace*{0.12cm}
+      \end{minipage}
+    }\\[0.3cm]
+    \fcolorbox{boxborder}{white}{
+      \begin{minipage}{0.95\textwidth}
+        \vspace*{0.12cm}
+        \centering
+        {\small \color{ihfcblue} \textbf{Live Industry 5.0 Enterprise DApp Dashboard}}\\[0.1cm]
+        \includegraphics[width=0.96\textwidth,height=5.2cm,keepaspectratio]{assets/img/industry_50_smart_factory_dapp.png}
+        \vspace*{0.12cm}
+      \end{minipage}
+    }
+  \end{center}
+\end{minipage}
+\end{document}

@@ -1,0 +1,38 @@
+\documentclass[landscape,a4paper,10pt]{article}
+\input{../slide_preamble.tex}
+
+\begin{document}
+\slideheader{Milestone with timelines}
+\vspace*{0.1cm}
+\begin{table}[h]
+  \centering
+  \large
+  \setlength{\tabcolsep}{12pt}
+  \renewcommand{\arraystretch}{1.75}
+  \begin{tabular}{c p{4.5cm} p{13.0cm}}
+    \toprule
+    \rowcolor{ihfcblue}
+    \color{white}\textbf{Milestone} & \color{white}\textbf{Timeline} & \color{white}\textbf{Key Deliverables \& Objectives} \\
+    \midrule
+    \textbf{Phase 1} & \textbf{Months 1--6} & Hardware Security Module (ATECC608B) \& Multi-RF PCB Design; SX1262 LoRaWAN and nRF24 stack integration. \\
+    \rowcolor{lightbg}
+    \textbf{Phase 2} & \textbf{Months 7--12} & Industrial Gateway Server \& Vishvasya NBF Lite Chaincode (\texttt{pico2w\_sensor\_cc}) optimization. \\
+    \textbf{Phase 3} & \textbf{Months 13--18} & Enterprise React DApp UI Deployment \& Field Trials at CMTI and Tech Mahindra Smart Factory Testbeds. \\
+    \rowcolor{lightbg}
+    \textbf{Phase 4} & \textbf{Months 19--24} & 100-Node Stress Testing, Third-Party CERT-In Cybersecurity Audit \& Full Commercialization (TRL 9). \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\vspace*{0.4cm}
+
+\fcolorbox{boxborder}{lightbg}{
+  \begin{minipage}{0.96\textwidth}
+    \vspace*{0.25cm}
+    {\large \color{ihfcblue} \textbf{Execution Summary \& Verification Roadmap:}}\\[0.15cm]
+    \normalsize
+    The 24-month roadmap transitions the project from a **TRL 5 validated functional prototype** to a **TRL 9 field-certified commercial solution**. Each 6-month phase undergoes rigorous milestone reviews, hardware stress testing, and third-party security verification before commercial rollout.
+    \vspace*{0.25cm}
+  \end{minipage}
+}
+\end{document}

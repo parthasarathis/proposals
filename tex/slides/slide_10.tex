@@ -1,0 +1,42 @@
+\documentclass[landscape,a4paper,10pt]{article}
+\input{../slide_preamble.tex}
+
+\begin{document}
+\slideheader{Quarterly Investment Details}
+\vspace*{0.1cm}
+\begin{table}[h]
+  \centering
+  \large
+  \setlength{\tabcolsep}{12pt}
+  \renewcommand{\arraystretch}{1.65}
+  \begin{tabular}{p{5.5cm} c c c c r}
+    \toprule
+    \rowcolor{ihfcblue}
+    \color{white}\textbf{Budget Heads} & \color{white}\textbf{6 months} & \color{white}\textbf{6 months} & \color{white}\textbf{6 months} & \color{white}\textbf{6 months} & \color{white}\textbf{Total (Lakhs)} \\
+    \midrule
+    \textbf{Equipment} & INR 50.0 L & INR 25.0 L & INR 15.0 L & INR 8.0 L & \textbf{INR 98.0 L (49.2\%)} \\
+    \rowcolor{lightbg}
+    \textbf{Manpower} & INR 8.0 L & INR 8.0 L & INR 8.0 L & INR 8.0 L & \textbf{INR 32.0 L (16.1\%)} \\
+    \textbf{Consumables} & INR 12.0 L & INR 13.0 L & INR 12.0 L & INR 8.0 L & \textbf{INR 45.0 L (22.6\%)} \\
+    \rowcolor{lightbg}
+    \textbf{Contingency} & INR 2.5 L & INR 2.5 L & INR 2.5 L & INR 2.5 L & \textbf{INR 10.0 L (5.1\%)} \\
+    \textbf{Travel} & INR 2.0 L & INR 3.0 L & INR 2.5 L & INR 2.5 L & \textbf{INR 10.0 L (5.0\%)} \\
+    \midrule
+    \rowcolor{lightbg}
+    \textbf{\color{ihfcblue}Total} & \textbf{INR 74.5 L} & \textbf{INR 51.5 L} & \textbf{INR 40.0 L} & \textbf{INR 29.0 L} & \textbf{\color{ihfcred}INR 195.0 L} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\vspace*{0.35cm}
+
+\fcolorbox{boxborder}{lightbg}{
+  \begin{minipage}{0.96\textwidth}
+    \vspace*{0.25cm}
+    {\large \color{ihfcblue} \textbf{Budget Allocation Rationale:}}\\[0.15cm]
+    \normalsize
+    The total project budget requirement is **INR 195.0 Lakhs (INR 1.95 Crore)** distributed over 24 months in four 6-month tranches. Equipment expenditure (49.2%) is front-loaded in Months 1–12 for hardware prototyping, RF testbenches, and Private 5G base stations. Consumables and field pilots represent 22.6%, and specialized R&D engineering manpower accounts for 16.1%.
+    \vspace*{0.25cm}
+  \end{minipage}
+}
+\end{document}

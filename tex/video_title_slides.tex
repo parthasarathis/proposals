@@ -1,0 +1,163 @@
+\documentclass[landscape,a4paper,12pt]{article}
+\usepackage[landscape,a4paper,margin=0.4in,top=0.3in,bottom=0.3in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{tikz}
+
+\pagestyle{empty}
+
+% Brand Colors
+\definecolor{ihfcblue}{RGB}{14, 52, 102}
+\definecolor{pagadevcyan}{RGB}{14, 165, 233}
+\definecolor{darkbg}{RGB}{15, 23, 42}
+\definecolor{boxbg}{RGB}{245, 247, 250}
+
+\graphicspath{{/Users/admin/Desktop/COMPANY/UDYOG/assets/img/}}
+
+\begin{document}
+
+% -------------------------------------------------------------
+% MAIN TITLE INTRO SLIDE
+% -------------------------------------------------------------
+\begin{center}
+  \vspace*{0.3cm}
+  % Header Logos
+  \begin{minipage}[c]{0.25\textwidth}
+    \raggedright
+    \includegraphics[height=1.8cm,keepaspectratio]{left_side_logo.png}
+  \end{minipage}%
+  \begin{minipage}[c]{0.50\textwidth}
+    \centering
+    \includegraphics[height=2.2cm,keepaspectratio]{pagadev_official_website_logo.png}
+  \end{minipage}%
+  \begin{minipage}[c]{0.25\textwidth}
+    \raggedleft
+    \includegraphics[height=1.8cm,keepaspectratio]{right_side_logo.png}
+  \end{minipage}
+
+  \vspace*{0.4cm}
+  {\color{ihfcblue}\hrule height 2pt}
+  \vspace*{0.8cm}
+
+  {\Huge \color{ihfcblue} \textbf{PAGADEV DEEPTECH PRIVATE LIMITED}}\\[0.4cm]
+  {\Large \color{darkbg} \textbf{Next-Gen Cyber-Physical Systems \& Vishvasya NBF Lite IoT Blockchain}}\\[0.8cm]
+
+  \begin{tcolorbox}[colback=boxbg,colframe=ihfcblue,arc=4mm,width=0.88\textwidth,halign=center]
+    \vspace*{0.2cm}
+    {\large \color{ihfcblue} \textbf{Demonstration Video for IHFC IIT Delhi Commercialization Grant Application}}\\[0.15cm]
+    {\small \color{darkgray} Raspberry Pi Pico 2 W Telemetry Node $\cdot$ Sub-Millisecond 5G URLLC $\cdot$ Zero-Trust Auditability}
+    \vspace*{0.2cm}
+  \end{tcolorbox}
+\end{center}
+
+\clearpage
+
+% -------------------------------------------------------------
+% SCENARIO 1 INTRO SLIDE
+% -------------------------------------------------------------
+\begin{center}
+  \vspace*{0.2cm}
+  \begin{minipage}[c]{0.30\textwidth}
+    \raggedright
+    \includegraphics[height=1.5cm,keepaspectratio]{pagadev_official_website_logo.png}
+  \end{minipage}%
+  \begin{minipage}[c]{0.70\textwidth}
+    \raggedleft
+    {\Large \color{ihfcblue} \textbf{IHFC Call for Patent/Technology Commercialization}}
+  \end{minipage}
+  
+  \vspace*{0.3cm}
+  {\color{ihfcblue}\hrule height 1.8pt}
+  \vspace*{0.8cm}
+
+  {\large \color{pagadevcyan} \textbf{DEMONSTRATION SCENARIO 1}}\\[0.2cm]
+  {\Huge \color{ihfcblue} \textbf{Industrial Climate \& Environment Monitoring}}\\[0.6cm]
+
+  \begin{tcolorbox}[colback=boxbg,colframe=ihfcblue,arc=3mm,width=0.92\textwidth]
+    \vspace*{0.2cm}
+    {\Large \color{ihfcblue} \textbf{Key Telemetry Metrics Displayed:}}\\[0.3cm]
+    \begin{itemize}\setlength\itemsep{0.4em}
+      \item \large \textbf{Temperature (°C):} Real-time thermal stability sensing via Pico 2 W telemetry.
+      \item \large \textbf{Humidity (\%):} Relative industrial ambient humidity levels.
+      \item \large \textbf{Air Quality Index (AQI):} Continuous monitoring for particulate matter \& gas emissions.
+    \end{itemize}
+    \vspace*{0.2cm}
+  \end{tcolorbox}
+\end{center}
+
+\clearpage
+
+% -------------------------------------------------------------
+% SCENARIO 2 INTRO SLIDE
+% -------------------------------------------------------------
+\begin{center}
+  \vspace*{0.2cm}
+  \begin{minipage}[c]{0.30\textwidth}
+    \raggedright
+    \includegraphics[height=1.5cm,keepaspectratio]{pagadev_official_website_logo.png}
+  \end{minipage}%
+  \begin{minipage}[c]{0.70\textwidth}
+    \raggedleft
+    {\Large \color{ihfcblue} \textbf{IHFC Call for Patent/Technology Commercialization}}
+  \end{minipage}
+  
+  \vspace*{0.3cm}
+  {\color{ihfcblue}\hrule height 1.8pt}
+  \vspace*{0.8cm}
+
+  {\large \color{pagadevcyan} \textbf{DEMONSTRATION SCENARIO 2}}\\[0.2cm]
+  {\Huge \color{ihfcblue} \textbf{Industrial Water Quality \& Effluent Monitoring}}\\[0.6cm]
+
+  \begin{tcolorbox}[colback=boxbg,colframe=ihfcblue,arc=3mm,width=0.92\textwidth]
+    \vspace*{0.2cm}
+    {\Large \color{ihfcblue} \textbf{Key Telemetry Metrics Displayed:}}\\[0.3cm]
+    \begin{itemize}\setlength\itemsep{0.4em}
+      \item \large \textbf{pH Acidity Level:} Chemical neutrality \& industrial effluent acidity monitoring.
+      \item \large \textbf{Turbidity (NTU):} Water clarity index \& suspended solid particle telemetry.
+      \item \large \textbf{Dissolved Oxygen (mg/L):} Aquatic safety \& environmental compliance metric.
+    \end{itemize}
+    \vspace*{0.2cm}
+  \end{tcolorbox}
+\end{center}
+
+\clearpage
+
+% -------------------------------------------------------------
+% SCENARIO 3 INTRO SLIDE
+% -------------------------------------------------------------
+\begin{center}
+  \vspace*{0.2cm}
+  \begin{minipage}[c]{0.30\textwidth}
+    \raggedright
+    \includegraphics[height=1.5cm,keepaspectratio]{pagadev_official_website_logo.png}
+  \end{minipage}%
+  \begin{minipage}[c]{0.70\textwidth}
+    \raggedleft
+    {\Large \color{ihfcblue} \textbf{IHFC Call for Patent/Technology Commercialization}}
+  \end{minipage}
+  
+  \vspace*{0.3cm}
+  {\color{ihfcblue}\hrule height 1.8pt}
+  \vspace*{0.8cm}
+
+  {\large \color{pagadevcyan} \textbf{DEMONSTRATION SCENARIO 3}}\\[0.2cm]
+  {\Huge \color{ihfcblue} \textbf{Vishvasya NBF Lite Cryptographic Ledger}}\\[0.6cm]
+
+  \begin{tcolorbox}[colback=boxbg,colframe=ihfcblue,arc=3mm,width=0.92\textwidth]
+    \vspace*{0.2cm}
+    {\Large \color{ihfcblue} \textbf{Key Security Metrics Displayed:}}\\[0.3cm]
+    \begin{itemize}\setlength\itemsep{0.4em}
+      \item \large \textbf{Block Height Progression:} Real-time block additions to NBF blockchain network.
+      \item \large \textbf{SHA-256 Hashes \& Signatures:} Cryptographic integrity for zero-trust sensor payload.
+      \item \large \textbf{WebSocket Tx Receipts:} Instantaneous verification of telemetry audit trails.
+    \end{itemize}
+    \vspace*{0.2cm}
+  \end{tcolorbox}
+\end{center}
+
+\end{document}

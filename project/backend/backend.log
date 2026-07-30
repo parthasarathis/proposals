@@ -1,0 +1,21 @@
+🚀 [NBF Backend Server] Starting Flask-SocketIO server on port 5055...
+Traceback (most recent call last):
+  File "app.py", line 232, in <module>
+    socketio.run(app, host='0.0.0.0', port=5055, debug=False)
+  File "/Users/admin/Desktop/COMPANY/UDYOG/project/venv/lib/python3.7/site-packages/flask_socketio/__init__.py", line 729, in run
+    self.wsgi_server.serve_forever()
+  File "/Users/admin/Desktop/COMPANY/UDYOG/project/venv/lib/python3.7/site-packages/gevent/baseserver.py", line 398, in serve_forever
+    self.start()
+  File "/Users/admin/Desktop/COMPANY/UDYOG/project/venv/lib/python3.7/site-packages/gevent/baseserver.py", line 336, in start
+    self.init_socket()
+  File "/Users/admin/Desktop/COMPANY/UDYOG/project/venv/lib/python3.7/site-packages/gevent/pywsgi.py", line 1545, in init_socket
+    StreamServer.init_socket(self)
+  File "/Users/admin/Desktop/COMPANY/UDYOG/project/venv/lib/python3.7/site-packages/gevent/server.py", line 180, in init_socket
+    self.socket = self.get_listener(self.address, self.backlog, self.family)
+  File "/Users/admin/Desktop/COMPANY/UDYOG/project/venv/lib/python3.7/site-packages/gevent/server.py", line 192, in get_listener
+    return _tcp_listener(address, backlog=backlog, reuse_addr=cls.reuse_addr, family=family)
+  File "/Users/admin/Desktop/COMPANY/UDYOG/project/venv/lib/python3.7/site-packages/gevent/server.py", line 288, in _tcp_listener
+    sock.bind(address)
+  File "/Users/admin/Desktop/COMPANY/UDYOG/project/venv/lib/python3.7/site-packages/gevent/_socketcommon.py", line 563, in bind
+    return self._sock.bind(address)
+OSError: [Errno 48] Address already in use: ('0.0.0.0', 5055)

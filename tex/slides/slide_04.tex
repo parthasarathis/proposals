@@ -1,0 +1,59 @@
+\documentclass[landscape,a4paper,10pt]{article}
+\input{../slide_preamble.tex}
+
+\begin{document}
+\slideheader{Novelty of this technology over other available options in the market}
+\vspace*{0.1cm}
+\begin{minipage}[t]{0.52\textwidth}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.15cm}
+      {\large \color{ihfcblue} \textbf{1. Hardware Security Module (HSM) ECDSA Signing}}\\[0.1cm]
+      \normalsize Microchip ATECC608B executes ECDSA P-256 state signing directly on edge hardware, rendering physical microprobing \& payload tampering impossible.
+      \vspace*{0.15cm}
+    \end{minipage}
+  }
+  \vspace*{0.3cm}
+  
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.15cm}
+      {\large \color{ihfcblue} \textbf{2. Tri-Protocol Wireless Stack Integration}}\\[0.1cm]
+      \normalsize Unifies long-range LoRaWAN (15 km), local nRF24 mesh, and Private 5G URLLC ($<1$ ms) under a single zero-trust hardware architecture.
+      \vspace*{0.15cm}
+    \end{minipage}
+  }
+  \vspace*{0.3cm}
+
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.15cm}
+      {\large \color{ihfcblue} \textbf{3. Sovereign Vishvasya NBF Lite Blockchain}}\\[0.1cm]
+      \normalsize Native integration with MeitY's National Blockchain Framework running Hyperledger Fabric smart contract chaincode (\texttt{pico2w\_sensor\_cc}).
+      \vspace*{0.15cm}
+    \end{minipage}
+  }
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.45\textwidth}
+  \begin{center}
+    \fcolorbox{boxborder}{white}{
+      \begin{minipage}{0.95\textwidth}
+        \vspace*{0.12cm}
+        \centering
+        {\small \color{ihfcblue} \textbf{RF Spectrum \& Sub-Millisecond 5G Testbench}}\\[0.1cm]
+        \includegraphics[width=0.96\textwidth,height=6.2cm,keepaspectratio]{assets/img/keysight_oscilloscope_rf_testbench.png}
+        \vspace*{0.12cm}
+      \end{minipage}
+    }\\[0.3cm]
+    \fcolorbox{ihfcred}{white}{
+      \begin{minipage}{0.95\textwidth}
+        \vspace*{0.15cm}
+        {\large \color{ihfcred} \textbf{4. Non-Chinese Silicon Sovereignty}}\\[0.1cm]
+        \small 100\% non-Chinese active silicon BOM (RP2040, ATECC608B, SX1262, nRF24L01+, Qualcomm 5G) ensuring national data security.
+        \vspace*{0.15cm}
+      \end{minipage}
+    }
+  \end{center}
+\end{minipage}
+\end{document}

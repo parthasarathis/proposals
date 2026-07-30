@@ -1,0 +1,695 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.29)  29 JUL 2026 23:25
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**/Users/admin/Desktop/COMPANY/UDYOG/tex/master_presentation.tex
+(/Users/admin/Desktop/COMPANY/UDYOG/tex/master_presentation.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-06-18>
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/standalone/standalone.sty
+Package: standalone 2025/02/22 v1.5a Package to include TeX sub-files with preambles
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/tools/shellesc.sty
+Package: shellesc 2023/07/08 v1.0d unified shell escape interface for LaTeX
+Package shellesc Info: Restricted shell escape enabled on input line 77.
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/generic/iftex/ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2025/11/04 v2.10 package option processing (HA)
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/generic/xkeyval/xkeyval.tex (/Users/admin/Library/TinyTeX/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks17
+\XKV@tempa@toks=\toks18
+\XKV@tempb@toks=\toks19
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/generic/xkeyval/keyval.tex))
+\XKV@depth=\count284
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/currfile/currfile.sty
+Package: currfile 2024/03/14 v1.0 Provides the file path elements of the current input file
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/filehook/filehook.sty
+Package: filehook 2022/10/25 v0.8b Hooks for input files
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/filehook/filehook-2020.sty
+Package: filehook-2020 2022/10/25 v0.8b Hooks for input files
+))
+\c@currfiledepth=\count285
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/gincltex/gincltex.sty (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/svn-prov/svn-prov.sty
+Package: svn-prov 2010/04/24 v3.1862 Package Date/Version from SVN Keywords
+)
+Package: gincltex 2011/09/04 v0.3 Include external LaTeX files like graphics
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/adjustbox/adjustbox.sty
+Package: adjustbox 2025/02/26 v1.3c Adjusting TeX boxes (trim, clip, ...)
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/adjustbox/adjcalc.sty
+Package: adjcalc 2012/05/16 v1.1 Provides advanced setlength with multiple back-ends (calc, etex, pgfmath)
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/adjustbox/trimclip.sty
+Package: trimclip 2025/02/21 v1.2a Trim and clip general TeX material
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen151
+\Gin@req@width=\dimen152
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/collectbox/collectbox.sty
+Package: collectbox 2022/10/17 v0.4c Collect macro arguments as boxes
+\collectedbox=\box53
+)
+\tc@llx=\dimen153
+\tc@lly=\dimen154
+\tc@urx=\dimen155
+\tc@ury=\dimen156
+Package trimclip Info: Using driver 'tc-pdftex.def'.
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/adjustbox/tc-pdftex.def
+File: tc-pdftex.def 2025/02/26 v2.3 Clipping driver for pdftex
+))
+\adjbox@Width=\dimen157
+\adjbox@Height=\dimen158
+\adjbox@Depth=\dimen159
+\adjbox@Totalheight=\dimen160
+\adjbox@pwidth=\dimen161
+\adjbox@pheight=\dimen162
+\adjbox@pdepth=\dimen163
+\adjbox@ptotalheight=\dimen164
+)
+\gincltex@box=\box54
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/filemod/filemod-expmin.sty
+Package: filemod-expmin 2011/09/19 v1.2 Get and compare file modification times (expandable; minimal)
+)) (/Users/admin/Desktop/COMPANY/UDYOG/tex/slide_preamble.tex (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count286
+\Gm@cntv=\count287
+\c@Gm@tempcnt=\count288
+\Gm@bindingoffset=\dimen165
+\Gm@wd@mp=\dimen166
+\Gm@odd@mp=\dimen167
+\Gm@even@mp=\dimen168
+\Gm@layoutwidth=\dimen169
+\Gm@layoutheight=\dimen170
+\Gm@layouthoffset=\dimen171
+\Gm@layoutvoffset=\dimen172
+\Gm@dimlist=\toks20
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks21
+\inpenc@posthook=\toks22
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/psnfss/helvet.sty
+Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen173
+\lightrulewidth=\dimen174
+\cmidrulewidth=\dimen175
+\belowrulesep=\dimen176
+\belowbottomsep=\dimen177
+\aboverulesep=\dimen178
+\abovetopsep=\dimen179
+\cmidrulesep=\dimen180
+\cmidrulekern=\dimen181
+\defaultaddspace=\dimen182
+\@cmidla=\count289
+\@cmidlb=\count290
+\@aboverulesep=\dimen183
+\@belowrulesep=\dimen184
+\@thisruleclass=\count291
+\@lastruleclass=\count292
+\@thisrulewidth=\dimen185
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/tools/array.sty
+Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen186
+\ar@mcellbox=\box55
+\extrarowheight=\dimen187
+\NC@list=\toks23
+\extratabsurround=\skip51
+\backup@length=\skip52
+\ar@cellbox=\box56
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/colortbl/colortbl.sty
+Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
+new hooks used!!
+\minrowclearance=\skip53
+\rownum=\count293
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\enitkv@toks@=\toks24
+\labelindent=\skip54
+\enit@outerparindent=\dimen188
+\enit@toks=\toks25
+\enit@inbox=\box57
+\enit@count@id=\count294
+\enitdp@description=\count295
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+\f@nch@headwidth=\skip55
+\f@nch@offset@elh=\skip56
+\f@nch@offset@erh=\skip57
+\f@nch@offset@olh=\skip58
+\f@nch@offset@orh=\skip59
+\f@nch@offset@elf=\skip60
+\f@nch@offset@erf=\skip61
+\f@nch@offset@olf=\skip62
+\f@nch@offset@orf=\skip63
+\f@nch@height=\skip64
+\f@nch@footalignment=\skip65
+\f@nch@widthL=\skip66
+\f@nch@widthC=\skip67
+\f@nch@widthR=\skip68
+\@temptokenb=\toks26
+))
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 5.
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/psnfss/t1phv.fd
+File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
+) (/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-02-18 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count296
+) (/Users/admin/Desktop/COMPANY/UDYOG/tex/master_presentation.aux)
+\openout1 = `master_presentation.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: landscape includehead includefoot 
+* h-part:(L,W,R)=(28.90755pt, 787.23175pt, 28.90755pt)
+* v-part:(T,H,B)=(14.45377pt, 564.98662pt, 18.06749pt)
+* \paperwidth=845.04684pt
+* \paperheight=597.50787pt
+* \textwidth=787.23175pt
+* \textheight=527.6917pt
+* \oddsidemargin=-43.36244pt
+* \evensidemargin=-43.36244pt
+* \topmargin=-57.81622pt
+* \headheight=12.0pt
+* \headsep=7.22743pt
+* \topskip=10.0pt
+* \footskip=18.06749pt
+* \marginparwidth=144.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_01.tex
+<../assets/img/left_side_logo.png, id=1, 218.8175pt x 317.185pt>
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 10.
+(pdftex.def)             Requested size: 43.18175pt x 62.59596pt.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 11.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 11.
+<../assets/img/right_side_logo.png, id=3, 77.28876pt x 77.28876pt>
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 20.
+(pdftex.def)             Requested size: 62.59764pt x 62.59596pt.
+
+Overfull \hbox (2.10796pt too wide) in paragraph at lines 6--22
+ [][][] 
+ []
+
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <12> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 31.
+) [1
+
+{/Users/admin/Library/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/Users/admin/Library/TinyTeX/texmf-dist/fonts/enc/dvips/base/8r.enc} </Users/admin/Desktop/COMPANY/UDYOG/tex/../assets/img/left_side_logo.png> </Users/admin/Desktop/COMPANY/UDYOG/tex/../assets/img/right_side_logo.png>] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_02.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+LaTeX Font Info:    Trying to load font information for TS1+phv on input line 8.
+(/Users/admin/Library/TinyTeX/texmf-dist/tex/latex/psnfss/ts1phv.fd
+File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
+)
+! Misplaced alignment tab character &.
+<argument> Critical MSME &
+                           Safety Impact Summary:
+l.35 }
+      
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+) [2
+
+] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_03.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+<assets/img/indigenous_wsn_pcb_node.png, id=17, 246.6816pt x 246.6816pt>
+File: assets/img/indigenous_wsn_pcb_node.png Graphic file (type png)
+<use assets/img/indigenous_wsn_pcb_node.png>
+Package pdftex.def Info: assets/img/indigenous_wsn_pcb_node.png  used on input line 49.
+(pdftex.def)             Requested size: 147.9574pt x 147.9574pt.
+<assets/img/industry_50_smart_factory_dapp.png, id=18, 246.6816pt x 246.6816pt>
+File: assets/img/industry_50_smart_factory_dapp.png Graphic file (type png)
+<use assets/img/industry_50_smart_factory_dapp.png>
+Package pdftex.def Info: assets/img/industry_50_smart_factory_dapp.png  used on input line 58.
+(pdftex.def)             Requested size: 147.9574pt x 147.9574pt.
+) [3
+
+ <./assets/img/indigenous_wsn_pcb_node.png> <./assets/img/industry_50_smart_factory_dapp.png>] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_04.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+<assets/img/keysight_oscilloscope_rf_testbench.png, id=25, 246.6816pt x 246.6816pt>
+File: assets/img/keysight_oscilloscope_rf_testbench.png Graphic file (type png)
+<use assets/img/keysight_oscilloscope_rf_testbench.png>
+Package pdftex.def Info: assets/img/keysight_oscilloscope_rf_testbench.png  used on input line 48.
+(pdftex.def)             Requested size: 176.40987pt x 176.40987pt.
+) [4
+
+ <./assets/img/keysight_oscilloscope_rf_testbench.png>] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_05.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 12.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 12.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 12.
+
+Underfull \hbox (badness 10000) in paragraph at lines 17--17
+[]|\T1/phv/b/n/12 HSM Cryp-to-graphic
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 22--22
+[]|\T1/phv/b/n/12 100% Non-Chinese Sil-i-con
+ []
+
+<assets/img/vishvasya_nbf_blockchain_server.png, id=29, 246.6816pt x 246.6816pt>
+File: assets/img/vishvasya_nbf_blockchain_server.png Graphic file (type png)
+<use assets/img/vishvasya_nbf_blockchain_server.png>
+Package pdftex.def Info: assets/img/vishvasya_nbf_blockchain_server.png  used on input line 46.
+(pdftex.def)             Requested size: 119.50114pt x 119.50114pt.
+) [5
+
+ <./assets/img/vishvasya_nbf_blockchain_server.png>] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_06.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--21
+
+ []
+
+! Misplaced alignment tab character &.
+<argument> Commercial Potential &
+                                  Scale-Up
+l.34   }
+        
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+<assets/img/lorawan_water_monitoring_node.png, id=35, 246.6816pt x 246.6816pt>
+File: assets/img/lorawan_water_monitoring_node.png Graphic file (type png)
+<use assets/img/lorawan_water_monitoring_node.png>
+Package pdftex.def Info: assets/img/lorawan_water_monitoring_node.png  used on input line 47.
+(pdftex.def)             Requested size: 136.57489pt x 136.57489pt.
+<assets/img/private_5g_urllc_base_station.png, id=36, 246.6816pt x 246.6816pt>
+File: assets/img/private_5g_urllc_base_station.png Graphic file (type png)
+<use assets/img/private_5g_urllc_base_station.png>
+Package pdftex.def Info: assets/img/private_5g_urllc_base_station.png  used on input line 56.
+(pdftex.def)             Requested size: 136.57489pt x 136.57489pt.
+) [6
+
+ <./assets/img/lorawan_water_monitoring_node.png> <./assets/img/private_5g_urllc_base_station.png>] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_07.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+
+Underfull \hbox (badness 5431) in paragraph at lines 19--20
+[]|\T1/phv/m/n/12 Industrial Gate-way Server & Vish-vasya NBF Lite Chain-code
+ []
+
+) [7
+
+] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_08.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 29--29
+
+ []
+
+<assets/img/smt_pcb_assembly_line.png, id=45, 246.6816pt x 246.6816pt>
+File: assets/img/smt_pcb_assembly_line.png Graphic file (type png)
+<use assets/img/smt_pcb_assembly_line.png>
+Package pdftex.def Info: assets/img/smt_pcb_assembly_line.png  used on input line 42.
+(pdftex.def)             Requested size: 176.40987pt x 176.40987pt.
+) [8
+
+ <./assets/img/smt_pcb_assembly_line.png>] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_09.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+! Misplaced alignment tab character &.
+<argument> Management &
+                        Technical Leadership
+l.20   }
+        
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 20--20
+
+ []
+
+<assets/img/ourteam/1_mathiazhagan.png, id=49, 114.4275pt x 161.403pt>
+File: assets/img/ourteam/1_mathiazhagan.png Graphic file (type png)
+<use assets/img/ourteam/1_mathiazhagan.png>
+Package pdftex.def Info: assets/img/ourteam/1_mathiazhagan.png  used on input line 39.
+(pdftex.def)             Requested size: 76.6538pt x 108.12221pt.
+<assets/img/ourteam/2_devarajan.png, id=50, 126.4725pt x 159.59625pt>
+File: assets/img/ourteam/2_devarajan.png Graphic file (type png)
+<use assets/img/ourteam/2_devarajan.png>
+Package pdftex.def Info: assets/img/ourteam/2_devarajan.png  used on input line 39.
+(pdftex.def)             Requested size: 85.6798pt x 108.11975pt.
+<assets/img/ourteam/3_parthasarahi.png, id=51, 122.25674pt x 154.176pt>
+File: assets/img/ourteam/3_parthasarahi.png Graphic file (type png)
+<use assets/img/ourteam/3_parthasarahi.png>
+Package pdftex.def Info: assets/img/ourteam/3_parthasarahi.png  used on input line 39.
+(pdftex.def)             Requested size: 85.73769pt x 108.1224pt.
+<assets/img/ourteam/4_ganesh.png, id=52, 139.11975pt x 154.77824pt>
+File: assets/img/ourteam/4_ganesh.png Graphic file (type png)
+<use assets/img/ourteam/4_ganesh.png>
+Package pdftex.def Info: assets/img/ourteam/4_ganesh.png  used on input line 39.
+(pdftex.def)             Requested size: 97.18361pt x 108.12202pt.
+) [9
+
+ <./assets/img/ourteam/1_mathiazhagan.png> <./assets/img/ourteam/2_devarajan.png> <./assets/img/ourteam/3_parthasarahi.png> <./assets/img/ourteam/4_ganesh.png>] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_10.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+) [10
+
+] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_11.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 20--20
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 35--35
+
+ []
+
+<assets/img/auditor_qr_mobile_dapp.png, id=63, 246.6816pt x 246.6816pt>
+File: assets/img/auditor_qr_mobile_dapp.png Graphic file (type png)
+<use assets/img/auditor_qr_mobile_dapp.png>
+Package pdftex.def Info: assets/img/auditor_qr_mobile_dapp.png  used on input line 48.
+(pdftex.def)             Requested size: 176.40987pt x 176.40987pt.
+) [11
+
+ <./assets/img/auditor_qr_mobile_dapp.png>] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_12.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+) [12
+
+] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_13.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+) [13
+
+] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_14.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+
+ []
+
+) [14
+
+] (/Users/admin/Desktop/COMPANY/UDYOG/tex/slides/slide_15.tex
+File: ../assets/img/left_side_logo.png Graphic file (type png)
+<use ../assets/img/left_side_logo.png>
+Package pdftex.def Info: ../assets/img/left_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 35.3287pt x 51.21504pt.
+File: ../assets/img/right_side_logo.png Graphic file (type png)
+<use ../assets/img/right_side_logo.png>
+Package pdftex.def Info: ../assets/img/right_side_logo.png  used on input line 5.
+(pdftex.def)             Requested size: 51.2171pt x 51.21504pt.
+
+Overfull \hbox (2.10794pt too wide) in paragraph at lines 5--5
+ [][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 31--31
+[]|\T1/phv/m/n/10 Contribution of Men-tor in Prod-
+ []
+
+) [15
+
+] (/Users/admin/Desktop/COMPANY/UDYOG/tex/master_presentation.aux)
+ ***********
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-06-18>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 5524 strings out of 469158
+ 98482 string characters out of 5459599
+ 514865 words of memory out of 5000000
+ 34381 multiletter control sequences out of 15000+600000
+ 669899 words of font info for 79 fonts, out of 8000000 for 9000
+ 14 hyphenation exceptions out of 8191
+ 125i,15n,121p,505b,435s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ </Users/admin/Library/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1200.600pk> </Users/admin/Library/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1000.600pk></Users/admin/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></Users/admin/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></Users/admin/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></Users/admin/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></Users/admin/Library/TinyTeX/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></Users/admin/Library/TinyTeX/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></Users/admin/Library/TinyTeX/texmf-dist/fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on /Users/admin/Desktop/COMPANY/UDYOG/tex/master_presentation.pdf (15 pages, 7377692 bytes).
+PDF statistics:
+ 140 PDF objects out of 1000 (max. 8388607)
+ 66 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 71 words of extra memory for PDF output out of 10000 (max. 10000000)
+

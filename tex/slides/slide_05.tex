@@ -1,0 +1,48 @@
+\documentclass[landscape,a4paper,10pt]{article}
+\input{../slide_preamble.tex}
+
+\begin{document}
+\slideheader{National and International Competitors}
+\vspace*{0.1cm}
+\begin{table}[h]
+  \centering
+  \large
+  \setlength{\tabcolsep}{8pt}
+  \renewcommand{\arraystretch}{1.65}
+  \begin{tabular}{p{4.5cm} p{6.0cm} p{6.0cm} p{5.5cm}}
+    \toprule
+    \rowcolor{ihfcblue}
+    \color{white}\textbf{Feature / Metric} & \color{white}\textbf{Our Solution (Pico2W + NBF)} & \color{white}\textbf{Siemens MindSphere / AWS} & \color{white}\textbf{Legacy PLC / SCADA} \\
+    \midrule
+    \textbf{Data Integrity} & \textbf{HSM Cryptographic Blockchain} & Cloud Database / TLS Only & Centralized SQL (Editable) \\
+    \rowcolor{lightbg}
+    \textbf{Hardware Cost} & \textbf{Low (~INR 1,500 / node)} & High (>INR 1.2 Lakhs / gateway) & Moderate (~INR 45,000 / PLC) \\
+    \textbf{National Alignment} & \textbf{Vishvasya NBF Lite (MeitY)} & Foreign Proprietary Cloud & Local Proprietary Protocol \\
+    \rowcolor{lightbg}
+    \textbf{Silicon Sovereignty} & \textbf{100\% Non-Chinese Silicon BOM} & Mixed Global Components & Unknown Silicon Origin \\
+    \textbf{Latency / Safety} & \textbf{Private 5G URLLC ($<1$ ms)} & Standard Cloud (>50 ms) & Local Hardwired Bus \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\vspace*{0.35cm}
+
+\begin{center}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.96\textwidth}
+      \vspace*{0.2cm}
+      \begin{minipage}[c]{0.63\textwidth}
+        {\large \color{ihfcblue} \textbf{Sovereign Advantage over Global Competitors:}}\\[0.15cm]
+        \normalsize
+        Unlike cloud-dependent proprietary systems (Siemens, AWS IIoT) that store industrial telemetry in foreign datacenters with recurring subscription locks, UdyogTech Synapse integrates directly with **MeitY's Vishvasya National Blockchain Framework (NBF Lite)**. This guarantees 100\% data sovereignty, tamper-evident legal auditability, and sub-millisecond safety control loops at 1/80th the hardware cost.
+      \end{minipage}%
+      \hfill
+      \begin{minipage}[c]{0.32\textwidth}
+        \centering
+        \includegraphics[width=0.96\textwidth,height=4.2cm,keepaspectratio]{assets/img/vishvasya_nbf_blockchain_server.png}
+      \end{minipage}
+      \vspace*{0.2cm}
+    \end{minipage}
+  }
+\end{center}
+\end{document}

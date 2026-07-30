@@ -1,0 +1,425 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc, fit, backgrounds}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{listings}
+\usepackage{setspace}
+\usepackage{tfrupee}
+
+\onehalfspacing
+
+% Color Palette Definition
+\definecolor{brandblue}{RGB}{14, 116, 144}
+\definecolor{branddark}{RGB}{15, 23, 42}
+\definecolor{accentamber}{RGB}{217, 119, 6}
+\definecolor{accentemerald}{RGB}{16, 185, 129}
+\definecolor{lightbg}{RGB}{248, 250, 252}
+
+\hypersetup{colorlinks=true, linkcolor=brandblue, citecolor=brandblue, urlcolor=brandblue}
+
+% Header & Footer
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\textcolor{brandblue}{\small\textbf{UdyogTech Synapse 2026 Proposal | \rupee~1.99 Cr}}}
+\lhead{\textcolor{branddark}{\small\textbf{Sovereign Industry 5.0 CPS Platform}}}
+\rfoot{\thepage}
+\lfoot{\textcolor{gray}{\small Confidential -- DST / IHFC Grant Application}}
+
+\setlist{itemsep=6pt,topsep=8pt,parsep=4pt,leftmargin=20pt}
+\titlespacing*{\section}{0pt}{18pt}{10pt}
+\titlespacing*{\subsection}{0pt}{14pt}{8pt}
+\titlespacing*{\subsubsection}{0pt}{10pt}{6pt}
+
+\title{\vspace{-0.5cm}\textbf{\Huge Sovereign Industry 5.0 Cyber-Physical WSN Platform}\\[12pt]
+\Large Hardware-Encrypted (HSM) Multi-Protocol Edge Nodes (LoRaWAN / nRF24L01+ / Private 5G URLLC) with Vishvasya NBF Lite Blockchain \& Enterprise DApp\\[14pt]
+\large\textbf{Comprehensive Detailed Technical, Implementation \& Financial Project Report}}
+\author{\textbf{Proposal ID}: UDYOG-SYNAPSE-2026-199 \\
+\quad | \quad \textbf{Target Grant Ask}: \\
+\textbf{\rupee~1.99 Crore (199 Lakhs)}\\
+\textbf{Sponsoring Agency}: \\
+Department of Science \& Technology (DST) / NM-ICPS / IHFC (IIT Delhi)\\
+\textbf{Target Domain}: \\
+AI-Based Inspection, Quality, Safety \& Smart Factories / Smart Manufacturing}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\noindent This comprehensive project report details the design, engineering, multi-protocol communication, national blockchain integration, and financial deployment of a 100\% indigenous, sovereign \textbf{Industry 5.0 Cyber-Physical System (CPS)}. The platform addresses critical industrial data security vulnerabilities by deploying custom non-Chinese Wireless Sensor Network (WSN) nodes equipped with Microchip ATECC608B Hardware Security Modules (HSM), tri-protocol wireless connectivity (\textbf{Semtech SX1262 LoRaWAN, Nordic nRF24L01+ 2.4GHz GFSK, and Qualcomm Private 5G URLLC}), and native integration with MeitY's \textbf{Vishvasya National Blockchain Framework (NBF Lite)}. Real-time industrial telemetry, zero-trust auditability, and sub-millisecond human-robot (cobotics) safety compliance are delivered via a glassmorphic React DApp interface. The financial outlay of \textbf{\rupee~1.99 Crore over 24 months} is strictly rebalanced to comply with DST Office Memorandum manpower ceilings, prioritizing equipment asset creation (\rupee~98 Lakhs) and pilot deployments (\rupee~45 Lakhs).
+\end{abstract}
+
+\vspace{0.5cm}
+\tableofcontents
+\newpage
+
+\section{Project Overview \& Industry 5.0 Strategic Vision}
+
+\subsection{Background \& Paradigm Shift to Industry 5.0}
+Over the past decade, Industry 4.0 revolutionized manufacturing by introducing ubiquitous connectivity, centralized Internet of Things (IoT) platforms, and predictive maintenance. However, practical industrial deployments across Indian manufacturing hubs have revealed fundamental structural vulnerabilities that threaten national industrial sovereignty and data security:
+
+\begin{enumerate}
+    \item \textbf{Cyber-Physical Telemetry Spoofing \& Zero-Trust Deficits}: Standard legacy industrial sensors transmit unencrypted telemetry over local fieldbuses (Modbus RTU, CAN, 4-20mA current loops). Malicious actors or compromised edge devices can easily inject false telemetry into automated programmable logic controller (PLC) loops, leading to undetected batch corruption or process sabotage.
+    \item \textbf{Prohibitive Gateway \& Licensing Costs}: Commercial secure industrial IoT gateways rely on expensive x86 industrial PCs ($>\$1,500$ per node) running proprietary software stack subscriptions. This exorbitant cost prevents small and medium enterprises (MSMEs) in India from adopting advanced telemetry platforms.
+    \item \textbf{Audit Log Vulnerabilities in Centralized SQL Databases}: Environmental effluent discharge rates, toxic gas concentration readings, and mechanical vibration logs are typically recorded in centralized relational SQL databases. These logs remain vulnerable to retroactive database editing during compliance audits or regulatory investigations.
+\end{enumerate}
+
+\textbf{Industry 5.0} marks a fundamental paradigm shift from pure machine-centric automation to \textbf{Human-Centricity, Environmental Resilience, Sustainability, and Safe Human-Robot Collaboration (Cobotics)}. This project delivers a 100\% sovereign, hardware-secured Cyber-Physical System tailored specifically to the operating constraints of Indian MSMEs and smart factory initiatives under the National Mission on Interdisciplinary Cyber-Physical Systems (NM-ICPS).
+
+\subsection{Core Innovation Pillars}
+\begin{itemize}
+    \item \textbf{Pillar 1: Indigenous Non-Chinese Edge Hardware Layer}: Custom IP67 multi-layer PCB featuring Raspberry Pi RP2040 / Microchip SAM E54 MCUs, Microchip ATECC608B Hardware Security Modules (HSM), and tri-protocol wireless transceivers.
+    \item \textbf{Pillar 2: Tri-Protocol Wireless Communication Stack}: Seamless multi-bearer connectivity comprising LoRaWAN (up to 15 km range for remote monitoring), nRF24L01+ 2.4GHz GFSK (ultra-low-power local machine mesh), and Private 5G URLLC ($<1$ ms latency for mission-critical cobot safety).
+    \item \textbf{Pillar 3: Vishvasya NBF Lite Blockchain Integration}: Direct edge-to-blockchain ledger architecture submitting SHA-256 hardware-signed telemetry frames to MeitY's National Blockchain Framework running Hyperledger Fabric smart contract chaincode (\texttt{pico2w\_sensor\_cc}).
+    \item \textbf{Pillar 4: Enterprise Human-Centric DApp \& Safety Interface}: Glassmorphic React 18 DApp delivering real-time WebSockets telemetry streams, block explorer transaction verification, and automated human-cobot safety interlocks.
+\end{itemize}
+
+\section{System Architecture \& TikZ Circuit-System Diagrams}
+
+\subsection{End-to-End System Topology}
+The end-to-end architecture is designed as a three-tier sovereign stack. The lowest layer comprises custom hardware edge nodes that capture physical sensor inputs, perform cryptographic ECDSA signing on-chip using the ATECC608B HSM, and transmit encrypted frames over the appropriate wireless protocol. The gateway layer acts as a protocol translator and relays telemetry to the Vishvasya NBF Lite blockchain. The presentation layer visualizes live telemetry and provides zero-trust compliance verification.
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}[node distance=1.6cm and 1.2cm, every node/.style={font=\sffamily\small, align=center}, scale=1.0, transform shape]
+
+% Border Box - Edge Layer
+\node (edge_box) [draw=brandblue, fill=brandblue!5, rectangle, rounded corners, inner sep=14pt, minimum width=14cm, minimum height=4.2cm] {};
+\node at (edge_box.north west) [anchor=north west, font=\sffamily\bfseries\small, text=brandblue] {PILLAR 1: INDIGENOUS EDGE HARDWARE LAYER};
+
+\node (mcu) [rectangle, draw=brandblue, fill=brandblue!20, rounded corners, below=0.6cm of edge_box.north, text width=5.0cm] {\textbf{RP2040 / SAM E54 MCU}\\32-Bit ARM Cortex-M4F @ 120MHz};
+\node (hsm) [rectangle, draw=accentamber, fill=accentamber!20, rounded corners, left=1.0cm of mcu, text width=3.6cm] {\textbf{ATECC608B HSM}\\ECDSA P-256 / SHA-256};
+\node (rf) [rectangle, draw=accentemerald, fill=accentemerald!20, rounded corners, right=1.0cm of mcu, text width=3.8cm] {\textbf{Multi-RF Transceivers}\\LoRaWAN / nRF24 / 5G URLLC};
+
+% Border Box - Gateway & NBF Layer
+\node (gw_box) [draw=branddark, fill=branddark!5, rectangle, rounded corners, inner sep=14pt, below=1.4cm of edge_box, minimum width=14cm, minimum height=3.8cm] {};
+\node at (gw_box.north west) [anchor=north west, font=\sffamily\bfseries\small, text=branddark] {PILLAR 2: SOVEREIGN GATEWAY \& NBF LEDGER LAYER};
+
+\node (gw) [rectangle, draw=branddark, fill=branddark!20, rounded corners, below=0.6cm of gw_box.north, text width=5.5cm] {\textbf{Industrial Gateway Server}\\LoRaWAN / 2.4GHz / 5G UPF Core};
+\node (nbf) [rectangle, draw=brandblue, fill=brandblue!30, rounded corners, below=0.7cm of gw, text width=6.0cm] {\textbf{Vishvasya NBF Lite Network}\\Hyperledger Fabric / Chaincode};
+
+% Border Box - DApp Layer
+\node (dapp_box) [draw=accentemerald, fill=accentemerald!5, rectangle, rounded corners, inner sep=14pt, below=1.4cm of gw_box, minimum width=14cm, minimum height=3.0cm] {};
+\node at (dapp_box.north west) [anchor=north west, font=\sffamily\bfseries\small, text=accentemerald] {PILLAR 3: ENTERPRISE DAPP \& SAFETY LAYER};
+
+\node (dapp) [rectangle, draw=accentemerald, fill=accentemerald!30, rounded corners, below=0.6cm of dapp_box.north, text width=7.0cm] {\textbf{React + Vite DApp UI}\\WebSockets Stream / Block Explorer};
+
+% Interconnections
+\draw[Latex-Latex, line width=1.4pt, brandblue] (hsm) -- (mcu);
+\draw[Latex-Latex, line width=1.4pt, brandblue] (mcu) -- (rf);
+\draw[-Latex, line width=1.6pt, accentamber] (rf) -- node[right, font=\scriptsize] {Hardware Signed Telemetry} (gw);
+\draw[-Latex, line width=1.6pt, branddark] (gw) -- node[right, font=\scriptsize] {gRPC Invoke} (nbf);
+\draw[-Latex, line width=1.6pt, accentemerald] (nbf) -- node[right, font=\scriptsize] {Block Events} (dapp);
+
+\end{tikzpicture}
+\caption{End-to-End System Architecture Diagram of the Sovereign Industry 5.0 CPS Platform.}
+\label{fig:tikz_system}
+\end{figure}
+
+\section{Hardware Engineering \& Non-Chinese IC Strategy}
+
+\subsection{Non-Chinese Silicon Component Selection}
+To guarantee complete supply chain sovereignty and mitigate geopolitical risks associated with component backdoors, all active silicon components are selected strictly from non-Chinese semiconductor wafer fabs across the United States, European Union, United Kingdom, Norway, and Taiwan:
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabularx}{\linewidth}{XlXl}
+\toprule
+\textbf{Component Type} & \textbf{Part Number} & \textbf{Manufacturer \& Fab Location} & \textbf{Key Function} \\
+\midrule
+Main MCU & RP2040 / SAM E54 & Raspberry Pi (UK) / Microchip (USA) & Core sensor execution \& MicroPython HAL \\
+Hardware Security Module & ATECC608B & Microchip Technology (USA) & Hardware ECDSA P-256 signing \& SHA-256 \\
+LoRaWAN Transceiver & SX1262 & Semtech Corporation (USA) & Long-range telemetry up to 15 km \\
+2.4GHz RF Transceiver & nRF24L01+ & Nordic Semiconductor (Norway) & Ultra-low-power local machine mesh \\
+Private 5G URLLC Module & RM500Q-GL & Quectel / Qualcomm (USA Fab) & Sub-millisecond human-cobot safety \\
+Industrial Sensors & Analog Devices & ADI / STMicroelectronics (EU/USA) & Vibration, pH, Gas, Temp, Proximity \\
+\bottomrule
+\end{tabularx}
+\caption{Non-Chinese Active Silicon Component BOM Matrix.}
+\label{tab:bom}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.65\linewidth]{/Users/admin/.gemini/antigravity-ide/brain/8c8c1fd5-c4c1-42bd-a129-259bec27e0ee/indigenous_wsn_pcb_node.png}
+\caption{Photorealistic Close-Up of the Indigenous Custom IP67 Industrial WSN PCB Node featuring the RP2040 Microcontroller, ATECC608B Hardware Security Chip, SX1262 LoRaWAN module, nRF24L01+ 2.4GHz RF, and Quectel Private 5G URLLC M.2 module.}
+\label{fig:pcb_node}
+\end{figure}
+
+\subsection{Automated PCB Assembly \& Manufacturing Readiness}
+The custom 6-layer High-Density Interconnect (HDI) PCB is designed for high-volume automated manufacturing. Surface Mount Technology (SMT) pick-and-place runs ensure precise chip placement and thermal dissipation for industrial temperature ranges ($-40^\circ\text{C}$ to $+85^\circ\text{C}$).
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.65\linewidth]{/Users/admin/.gemini/antigravity-ide/brain/8c8c1fd5-c4c1-42bd-a129-259bec27e0ee/smt_pcb_assembly_line.png}
+\caption{Automated Surface Mount Technology (SMT) Pick-and-Place machine mounting Microchip ATECC608B hardware security chips onto custom IP67 industrial control PCB boards.}
+\label{fig:smt_assembly}
+\end{figure}
+
+\subsection{Hardware Security Module (HSM) Cryptographic Logic}
+The Microchip ATECC608B stores private keys inside protected EEPROM silicon equipped with active shield layers, internal memory encryption, and physical tamper detection. Private keys never leave the hardware security chip. Each telemetry frame generated by the microcontroller is sent over I2C to the ATECC608B, which generates an elliptic curve digital signature:
+
+\begin{equation}
+\text{Signature} = \text{ECDSA-Sign}_{K_{\text{private}}}\Big(\text{SHA-256}(\text{DeviceId} \mathbin{\Vert} \text{Payload} \mathbin{\Vert} T_{\text{UTC}})\Big)
+\end{equation}
+
+This cryptographic signature guarantees that every telemetry packet received at the gateway or committed to the blockchain is mathematically provable and originates exclusively from a genuine physical sensor node.
+
+\section{Tri-Protocol Industrial Wireless Communications}
+
+\subsection{LoRaWAN (Semtech SX1262)}
+Used for long-range, battery-operated remote environmental and water effluent monitoring up to 15 km in line-of-sight conditions. Operates in the 865--867 MHz India license-exempt frequency band utilizing Chirp Spread Spectrum (CSS) modulation.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.65\linewidth]{/Users/admin/.gemini/antigravity-ide/brain/8c8c1fd5-c4c1-42bd-a129-259bec27e0ee/lorawan_water_monitoring_node.png}
+\caption{Ruggedized IP67 Outdoor WSN Node Enclosure with SX1262 LoRaWAN antenna, submerged optical pH/turbidity probes, and integrated solar panel deployed at a factory effluent discharge outlet.}
+\label{fig:lorawan_water_node}
+\end{figure}
+
+\subsection{nRF24L01+ Local Industrial Mesh}
+Operates in the 2.4 GHz ISM band with GFSK modulation at data rates up to 2 Mbps. Used for dense, low-power intra-factory machine health sensor networks where low latency and long battery life are required for monitoring rotating machinery vibration and temperature.
+
+\subsection{Private 5G URLLC (Ultra-Reliable Low-Latency Communication)}
+Integrated via M.2 Quectel RM500Q-GL module connected to an on-premise 5G Private Network (gNodeB + Open5GS UPF core). Achieves sub-millisecond ($<1$ ms) round-trip latency and 99.999\% transmission reliability required for mission-critical human-cobot safety interlocks.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.65\linewidth]{/Users/admin/.gemini/antigravity-ide/brain/8c8c1fd5-c4c1-42bd-a129-259bec27e0ee/private_5g_urllc_base_station.png}
+\caption{Industrial Private 5G Sub-6GHz gNodeB Base Station mounted in the factory facility with an on-premise Quectel 5G UPF core server rack executing Ultra-Reliable Low-Latency Communication (URLLC).}
+\label{fig:5g_base_station}
+\end{figure}
+
+\section{Vishvasya NBF Lite Blockchain Integration}
+
+\subsection{National Blockchain Framework Architecture}
+The backend gateway server relays verified telemetry frames directly to India's \textbf{Vishvasya National Blockchain Framework (NBF Lite)} running Hyperledger Fabric core. This ensures zero-trust data immutability and regulatory compliance for industrial data logs.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.65\linewidth]{/Users/admin/.gemini/antigravity-ide/brain/8c8c1fd5-c4c1-42bd-a129-259bec27e0ee/vishvasya_nbf_blockchain_server.png}
+\caption{Enterprise 2U Dual-Processor Blockchain Node Server Rack hosting Vishvasya NBF Lite Hyperledger Fabric peer nodes committing SHA-256 telemetry block records.}
+\label{fig:nbf_server}
+\end{figure}
+
+\begin{equation}
+\text{TxHash} = \text{SHA-256}\Big(\text{DeviceId} \mathbin{\Vert} \text{Payload} \mathbin{\Vert} \text{ECDSA}_{\text{HSM}} \mathbin{\Vert} \text{BlockHeight} \mathbin{\Vert} T_{\text{UTC}}\Big)
+\end{equation}
+
+\subsection{Hyperledger Fabric Chaincode (\texttt{pico2w\_sensor\_cc})}
+The chaincode enforces data validation, verifying that the hardware signature matches the registered device public key stored on the ledger state before committing blocks:
+
+\begin{lstlisting}[language=Python, basicstyle=\ttfamily\small, keywordstyle=\color{brandblue}, stringstyle=\color{accentamber}, commentstyle=\color{accentemerald}]
+def RecordSensorData(stub, args):
+    device_id = args[0]
+    payload_json = args[1]
+    
+    # 1. Parse Canonical Payload & Hardware Signature
+    data = json.loads(payload_json)
+    signature = data.get("ecdsa_signature")
+    
+    # 2. Retrieve Public Key from NBF World State
+    pub_key = stub.GetState("PUBKEY_" + device_id)
+    
+    # 3. Verify Cryptographic Signature
+    if not crypto_verify(pub_key, data["raw_bytes"], signature):
+        return shim.Error("INVALID_HARDWARE_SIGNATURE")
+        
+    # 4. Commit State to NBF Blockchain Ledger
+    stub.PutState("TX_" + data["txHash"], json.dumps(data))
+    return shim.Success(b"COMMITTED_TO_NBF")
+\end{lstlisting}
+
+\section{Detailed Justification of Equipment \& Expenditure Items}
+
+To ensure complete transparency and justify the **\rupee~1.99 Crore grant request**, every major equipment asset, consumable process, and testing expenditure is broken down into itemized costs and technical justifications:
+
+\subsection{Itemized Breakdown of Capital Equipment \& Testbed Assets (\rupee~98.0 Lakhs)}
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabularx}{\linewidth}{XcrX}
+\toprule
+\textbf{Equipment / Capital Item} & \textbf{Qty} & \textbf{Cost (\rupee~)} & \textbf{Technical \& Operational Justification} \\
+\midrule
+\textbf{Private 5G Sub-6GHz gNodeB Base Station \& UPF Core Server} & 1 Unit & \rupee~38,00,000 & On-premise 5G Standalone (SA) radio access network (gNodeB) and Open5GS User Plane Function (UPF) server executing Ultra-Reliable Low-Latency Communication (URLLC) slices ($<1$ ms latency) for mission-critical human-cobot safety interlocks. \\
+\midrule
+\textbf{100x Industrial WSN PCB Hardware Rigs} & 100 Sets & \rupee~20,00,000 & Complete component BOM (RP2040 MCUs, ATECC608B HSM chips, SX1262 LoRaWAN modules, nRF24L01+ chips, and Quectel RM500Q-GL 5G cards) @ \rupee~20,000 per node for 100-node stress testing. \\
+\midrule
+\textbf{Industrial Outdoor LoRaWAN 8-Channel Gateway Hubs} & 4 Units & \rupee~8,00,000 & IP67 multi-channel LoRaWAN gateways (Semtech SX1302 baseband) @ \rupee~2,00,000 per unit providing long-range (15 km) coverage across large industrial process plants. \\
+\midrule
+\textbf{Keysight High-Bandwidth Mixed Signal Oscilloscope \& Spectrum Analyzer} & 1 Unit & \rupee~18,00,000 & 1 GHz MSO with logic analyzer and spectrum analyzer modules for RF signal integrity validation across 2.4 GHz, 868 MHz, and Sub-6GHz 5G bands. \\
+\midrule
+\textbf{High-Performance Blockchain Node Server Rack} & 2 Units & \rupee~14,00,000 & Enterprise dual-processor Dell PowerEdge rack servers (64-core AMD EPYC, 256GB ECC RAM, 8TB NVMe) @ \rupee~7,00,000 per unit hosting Vishvasya NBF Lite Hyperledger Fabric peer nodes and Gevent WebSocket gateways. \\
+\midrule
+\textbf{TOTAL CAPITAL EQUIPMENT} & -- & \textbf{\rupee~98,00,000} & \textbf{Total Equipment Share: 49.2\% of Budget} \\
+\bottomrule
+\end{tabularx}
+\caption{Detailed Itemized Breakdown of Equipment Assets (\rupee~98 Lakhs).}
+\label{tab:equipment_breakdown}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.65\linewidth]{/Users/admin/.gemini/antigravity-ide/brain/8c8c1fd5-c4c1-42bd-a129-259bec27e0ee/keysight_oscilloscope_rf_testbench.png}
+\caption{Electronics R\&D Laboratory Workbench featuring a Keysight 1GHz Mixed Signal Oscilloscope (MSO) performing multi-channel signal integrity validation on 2.4GHz GFSK and 868MHz LoRa RF transceivers.}
+\label{fig:keysight_oscilloscope}
+\end{figure}
+
+\subsection{Itemized Breakdown of Consumables, PCB Fabrication \& Field Pilots (\rupee~45.0 Lakhs)}
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabularx}{\linewidth}{XcrX}
+\toprule
+\textbf{Process / Consumable Item} & \textbf{Qty / Run} & \textbf{Cost (\rupee~)} & \textbf{Technical \& Operational Justification} \\
+\midrule
+\textbf{Custom Multilayer IP67 PCB Fabrication \& SMT Assembly} & 5 Prototype Runs & \rupee~15,00,000 & 6-layer high-density interconnect (HDI) PCB fabrication, stencil production, and automated Surface Mount Technology (SMT) pick-and-place assembly runs. \\
+\midrule
+\textbf{IP67 Aluminium Die-Cast Ruggedized Enclosures} & 150 Units & \rupee~7,50,000 & CNC-machined aluminium IP67 enclosures with waterproof M12 industrial connectors, SMA antenna pass-throughs, and thermal heatsinks @ \rupee~5,000/unit. \\
+\midrule
+\textbf{Industrial Sensor Assemblies (Vibration, Gas, pH, Oxygen)} & 100 Sets & \rupee~12,50,000 & Calibrated industrial-grade sensor probes: ADI triaxial accelerometers, ST optical pH probes, optical dissolved oxygen, and toxic gas electrochemical sensors. \\
+\midrule
+\textbf{Field Pilot Testbed Installation \& Wiring Harnesses} & 2 Testbeds & \rupee~10,00,000 & Physical deployment, industrial DIN-rail mounting, shielding cables, and integration at Central Manufacturing Technology Institute (CMTI) and Tech Mahindra smart factory testbeds. \\
+\midrule
+\textbf{TOTAL CONSUMABLES \& PILOTS} & -- & \textbf{\rupee~45,00,000} & \textbf{Total Consumables Share: 22.6\% of Budget} \\
+\bottomrule
+\end{tabularx}
+\caption{Itemized Breakdown of Consumables, PCB Manufacturing \& Pilot Setups (\rupee~45 Lakhs).}
+\label{tab:consumables_breakdown}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.65\linewidth]{/Users/admin/.gemini/antigravity-ide/brain/8c8c1fd5-c4c1-42bd-a129-259bec27e0ee/auditor_qr_mobile_dapp.png}
+\caption{Industrial Safety Auditor using a ruggedized mobile tablet scanning a machinery WSN node QR label to verify instant Vishvasya NBF ledger cryptographic audit certificates.}
+\label{fig:auditor_qr_dapp}
+\end{figure}
+
+\section{Enterprise Decentralized Application (DApp) Layer}
+
+\subsection{Glassmorphic UI Architecture}
+The presentation layer is built using React 18 + Vite + TailwindCSS, communicating via Socket.IO WebSockets for millisecond-level telemetry updates and REST API fallback endpoints.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.65\linewidth]{/Users/admin/.gemini/antigravity-ide/brain/8c8c1fd5-c4c1-42bd-a129-259bec27e0ee/industry_50_smart_factory_dapp.png}
+\caption{Industry 5.0 Smart Factory Floor showing Human-Cobot Collaboration side-by-side with the Live Glassmorphic DApp displaying 5G URLLC Latency ($<1$ ms), Sensor Telemetry, and Vishvasya NBF Lite SHA-256 Block Commitments.}
+\label{fig:smart_factory_dapp}
+\end{figure}
+
+\subsection{DApp Security \& Role-Based Access Control (RBAC)}
+\begin{itemize}
+    \item \textbf{SuperAdmin}: System configuration, NBF chaincode deployment, and device onboarding.
+    \item \textbf{Plant Engineer}: Real-time telemetry monitoring, 5G URLLC latency tracking, and cobotic safety interlocks.
+    \item \textbf{Auditor / Inspector}: Read-only access to immutable SHA-256 block commitments and automated PDF compliance export.
+\end{itemize}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.65\linewidth]{/Users/admin/.gemini/antigravity-ide/brain/8c8c1fd5-c4c1-42bd-a129-259bec27e0ee/human_cobot_safety_interlock.png}
+\caption{Industry 5.0 Human Worker operating next to a 6-axis cobot arm inside a laser safety curtain grid with real-time sub-millisecond 5G URLLC safety compliance monitoring and Vishvasya NBF audit logging.}
+\label{fig:human_cobot_safety}
+\end{figure}
+
+\section{Financial Budget Breakdown (DST Norms Rebalanced \rupee~1.99 Cr)}
+
+\subsection{Rebalanced Budget Summary Table}
+The budget is strictly structured to comply with DST Office Memorandum manpower ceilings (prohibiting PI salaries) and PAMC review benchmarks:
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabularx}{\linewidth}{Xrrrrr}
+\toprule
+\textbf{Budget Head} & \textbf{Y1-H1} & \textbf{Y1-H2} & \textbf{Y2-H1} & \textbf{Y2-H2} & \textbf{Total Ask (\rupee~)} \\
+\midrule
+1. Equipment \& Testbeds & \rupee~50.0 L & \rupee~25.0 L & \rupee~15.0 L & \rupee~8.0 L & \textbf{\rupee~98.0 Lakhs (49.2\%)} \\
+2. Consumables \& Pilots & \rupee~12.0 L & \rupee~13.0 L & \rupee~12.0 L & \rupee~8.0 L & \textbf{\rupee~45.0 Lakhs (22.6\%)} \\
+3. Manpower (DST Norms) & \rupee~8.0 L & \rupee~8.0 L & \rupee~8.0 L & \rupee~8.0 L & \textbf{\rupee~32.0 Lakhs (16.1\%)} \\
+4. Testing \& CERT-In Audit & \rupee~2.0 L & \rupee~3.0 L & \rupee~4.5 L & \rupee~4.5 L & \textbf{\rupee~14.0 Lakhs (7.0\%)} \\
+5. Travel, Admin \& Contingency & \rupee~2.5 L & \rupee~2.5 L & \rupee~2.5 L & \rupee~2.5 L & \textbf{\rupee~10.0 Lakhs (5.1\%)} \\
+\midrule
+\textbf{TOTAL HALF-YEARLY} & \textbf{\rupee~74.5 L} & \textbf{\rupee~51.5 L} & \textbf{\rupee~42.0 L} & \textbf{\rupee~31.0 L} & \textbf{\rupee~1.99 Crore (100\%)} \\
+\bottomrule
+\end{tabularx}
+\caption{Rebalanced DST-Compliant Half-Yearly Budget Expenditure Schedule (\rupee~1.99 Crore Ask).}
+\label{tab:budget}
+\end{table}
+
+\subsection{Justification of Rebalanced Budget Allocation}
+\begin{itemize}
+    \item \textbf{Equipment (\rupee~98 Lakhs)}: Creation of high-value capital assets including Private 5G URLLC gNodeB core, 100x custom PCB WSN rigs, LoRaWAN gateways, server racks, and industrial sensors.
+    \item \textbf{Consumables \& Field Pilots (\rupee~45 Lakhs)}: Production of IP67 enclosures, PCB fabrication runs, and pilot installations at CMTI and Tech Mahindra testbeds.
+    \item \textbf{Manpower (\rupee~32 Lakhs)}: Strictly follows DST OM pay scales for 2 Senior R\&D Engineers (Project Associates) and 1 Technical Assistant for 24 months. PIs draw zero salary.
+    \item \textbf{Testing \& CERT-In Audit (\rupee~14 Lakhs)}: Mandatory third-party CERT-In cybersecurity audit, ISO 27001 compliance, and CE/FCC hardware certifications.
+\end{itemize}
+
+\section{Summary Matrix for Portal Slide 15}
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabularx}{\linewidth}{clX}
+\toprule
+\textbf{S.No.} & \textbf{Portal Parameter} & \textbf{Response / Value} \\
+\midrule
+1 & No. of Inventors & 4 \\
+2 & Total Market Size & \$350+ Billion Global Industry 5.0 \& Cyber-Physical Systems Market \\
+3 & Novelty in Idea & Hardware-Encrypted (HSM) multi-protocol telemetry natively linked to Vishvasya NBF Lite for sub-millisecond human-cobot safety \& zero-trust auditability. \\
+4 & Funding Till Now & \rupee~0 (Self-funded TRL 5 functional prototype) \\
+5 & Patent Filed & Drafted / Pending Submission \\
+6 & Patent Granted & No \\
+7 & Organization Category & General / MSME / Startup \\
+8 & Expectation from IHFC & \textbf{199 Lacs (\rupee~1.99 Crore)} \\
+9 & Mentor \& Affiliation & [IIT Delhi Faculty / Domain Expert Name \& Email] \\
+10 & Mentor Contribution & Technical guidance on Cyber-Physical System safety protocols \& NBF architecture. \\
+11 & Video Attached & Yes (Demo showcasing live dashboard, 5G latency, \& Pico 2 W telemetry transactions). \\
+\bottomrule
+\end{tabularx}
+\caption{Portal Master Summary Matrix (Slide 15 Template).}
+\label{tab:matrix}
+\end{table}
+
+\section{Project Implementation Roadmap (24 Months)}
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}[xscale=0.45, yscale=0.85, font=\sffamily\scriptsize]
+
+% Timeline Axis
+\draw[->, line width=1.2pt, branddark] (0,0) -- (25,0) node[right] {\textbf{Months}};
+
+\foreach \x in {0, 6, 12, 18, 24} {
+    \draw[line width=1pt, branddark] (\x, 0.15) -- (\x, -0.15) node[below] {\textbf{\x M}};
+}
+
+% Phase Bars
+\draw[fill=brandblue!40, draw=brandblue, line width=1pt] (0, 3) rectangle (6, 3.6) node[midway, black] {\textbf{Phase 1: Hardware Security \& Multi-RF PCB Design}};
+\draw[fill=accentamber!40, draw=accentamber, line width=1pt] (6, 2.1) rectangle (12, 2.7) node[midway, black] {\textbf{Phase 2: Gateway Server \& NBF Lite Chaincode}};
+\draw[fill=accentemerald!40, draw=accentemerald, line width=1pt] (12, 1.2) rectangle (18, 1.8) node[midway, black] {\textbf{Phase 3: DApp UI \& CMTI/Tech Mahindra Pilots}};
+\draw[fill=branddark!30, draw=branddark, line width=1pt] (18, 0.3) rectangle (24, 0.9) node[midway, black] {\textbf{Phase 4: 100-Node Stress Test \& CERT-In Audit}};
+
+\end{tikzpicture}
+\caption{Gantt Chart Roadmap for the 24-Month Project Implementation.}
+\label{fig:gantt}
+\end{figure}
+
+\section{Conclusion \& Strategic Expected Outcomes}
+The proposed \textbf{Sovereign Industry 5.0 Cyber-Physical WSN Platform} addresses India's strategic imperatives for industrial data sovereignty, zero-trust cybersecurity, and advanced manufacturing competitiveness. By leveraging non-Chinese hardware, MeitY's Vishvasya NBF Lite framework, and tri-protocol wireless connectivity, this project bridges the gap between academic R\&D and scalable commercial deployment.
+
+\end{document}

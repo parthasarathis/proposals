@@ -1,0 +1,566 @@
+\documentclass[landscape,a4paper,10pt]{article}
+\usepackage[landscape,margin=0.35in,top=0.3in,bottom=0.35in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\small \color{gray} IHFC Call for Patent/Technology/Prototype Commercialization}
+\fancyfoot[R]{\small \color{gray} Slide \thepage\ of 15}
+
+% Brand Colors matching Original IHFC Presentation
+\definecolor{ihfcblue}{RGB}{14, 52, 102}      % Deep IHFC Blue
+\definecolor{ihfcred}{RGB}{185, 28, 28}       % IHFC Red Accent
+\definecolor{darkgray}{RGB}{51, 51, 51}
+\definecolor{lightbg}{RGB}{245, 247, 250}
+\definecolor{boxborder}{RGB}{200, 210, 225}
+
+\newcommand{\slideheader}[1]{%
+  \begin{noindent}
+    % Left IHFC logo
+    \begin{minipage}[c]{0.10\textwidth}
+      \raggedright
+      \includegraphics[height=1.2cm]{LEFT SIDE LOG.png}
+    \end{minipage}%
+    % Title area
+    \begin{minipage}[c]{0.70\textwidth}
+      {\Huge \color{ihfcblue} \textbf{#1}}
+    \end{minipage}%
+    % Right logo
+    \begin{minipage}[c]{0.20\textwidth}
+      \raggedleft
+      \includegraphics[height=1.2cm]{right_side_logo.png}
+    \end{minipage}
+  \end{noindent}
+  \vspace*{0.12cm}
+  {\color{ihfcblue}\hrule height 1.8pt}
+  \vspace*{0.25cm}
+}
+% Optional TikZ background helper – uncomment and set image path to fill slide
+% \usepackage{tikz}
+% \newcommand{\slidebackground}[1]{%
+%   \begin{tikzpicture}[remember picture, overlay]
+%     \node at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight]{#1}};
+%   \end{tikzpicture}%
+% }
+
+
+\newcommand{\slidebreak}{\clearpage}
+
+\begin{document}
+
+% ==================== SLIDE 1 ====================
+\pagestyle{empty}
+\begin{center}
+  \vspace*{0.1cm}
+  \begin{minipage}[c]{0.25\textwidth}
+    \includegraphics[height=1.8cm]{LEFT SIDE LOG.png}
+  \end{minipage}%
+  \begin{minipage}[c]{0.50\textwidth}
+    \centering
+    {\Huge \color{ihfcblue} \textbf{IHFC - IIT DELHI}}\\
+    \vspace*{0.1cm}
+    {\large \color{gray} Technology Innovation Hub of IIT Delhi}
+  \end{minipage}%
+  \begin{minipage}[c]{0.25\textwidth}
+    \raggedleft
+    \includegraphics[height=1.8cm]{right_side_logo.png}
+  \end{minipage}
+
+  \vspace*{0.4cm}
+  {\color{ihfcblue}\hrule height 2pt}
+  \vspace*{0.5cm}
+
+  {\Huge \color{ihfcblue} \textbf{Presentation on IHFC Call for Patent/Technology/}}\\
+  \vspace*{0.15cm}
+  {\Huge \color{ihfcblue} \textbf{Prototype Commercialization}}\\[0.4cm]
+
+  {\Large \color{ihfcred} \textbf{Sovereign Industry 5.0 Cyber-Physical WSN Platform}}\\[0.15cm]
+  {\large \textit{Hardware-Encrypted (HSM) Multi-Protocol Edge Nodes (LoRaWAN / nRF24L01+ / Private 5G URLLC) with Vishvasya NBF Lite Blockchain \& Enterprise DApp}}\\[0.5cm]
+
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.92\textwidth}
+      \vspace*{0.12cm}
+      \centering
+      \large
+      \textbf{Inventors Names, Designation, Organization:}\\
+      Lead Principal Investigator \& Embedded Systems R\&D Team \quad|\quad Founder \& Lead Architect \quad|\quad UdyogTech Synapse\\[0.1cm]
+      \textbf{Title of Prototype:}\\
+      Sovereign Industry 5.0 Hardware-Encrypted (HSM) Multi-Protocol Cyber-Physical WSN Platform
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+  
+  \vfill
+  {\small \color{gray} *Separate proposal for each individual patent is requested.}
+\end{center}
+
+\slidebreak
+\pagestyle{fancy}
+
+% ==================== SLIDE 2 ====================
+\slideheader{Problem to be addressed}
+\begin{itemize}[leftmargin=1.5em,labelsep=0.8em,itemsep=1.3em]
+  \item {\Large \color{ihfcblue} \textbf{1. Cyber-Physical Telemetry Spoofing in Factory Control Loops:}}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.4em]
+    \item \large Industrial IoT sensors transmit unencrypted telemetry over Modbus/CAN/4-20mA buses, allowing rogue devices to inject false data without detection.
+    \item \large Spoofed telemetry compromises machine safety, human-robot collaboration, and industrial quality inspection.
+  \end{itemize}
+  
+  \item {\Large \color{ihfcblue} \textbf{2. Prohibitive Gateway Costs for Indian MSMEs:}}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.4em]
+    \item \large Existing commercial secure gateways rely on expensive x86 industrial PCs costing \textbf{>\$1,500 (INR 1.2+ Lakhs) per node}.
+    \item \large Prices out Indian MSMEs, tooling shops, and small process units from adopting zero-trust Industry 5.0 security.
+  \end{itemize}
+
+  \item {\Large \color{ihfcblue} \textbf{3. Audit Log Tampering in Central SQL Databases:}}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.4em]
+    \item \large Environmental discharge logs (water effluent pH, chemical turbidity, atmospheric pollutants) and machine health logs are stored in central editable databases.
+    \item \large Lack of cryptographic auditability leads to compliance disputes with pollution control boards and safety auditors.
+  \end{itemize}
+\end{itemize}
+
+\slidebreak
+
+% ==================== SLIDE 3 ====================
+\slideheader{Details of Technology/Product/Prototype}
+\begin{minipage}[t]{0.48\textwidth}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{TRL \& System Architecture}}\\[0.15cm]
+      \large
+      \textbf{TRL:} \textbf{TRL 5} (End-to-end prototype validated on testbeds with RP2040/ATECC608B nodes streaming to NBF Lite).\\[0.25cm]
+      \textbf{Four Core Innovation Pillars:}
+      \begin{itemize}[leftmargin=1.2em,itemsep=0.3em]
+        \item \textbf{Indigenous Hardware:} RP2040/SAM E54 + ATECC608B HSM chip + multi-RF modules.
+        \item \textbf{Tri-Protocol Stack:} LoRaWAN (15 km), nRF24L01+ (mesh), Private 5G URLLC ($<1$ ms latency).
+        \item \textbf{Vishvasya NBF Lite:} Hyperledger Fabric chaincode (\texttt{pico2w\_sensor\_cc}).
+        \item \textbf{Enterprise DApp:} React + Socket.IO WebSocket stream.
+      \end{itemize}
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \fcolorbox{ihfcred}{white}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcred} \textbf{Status of Patent \& Funding Details}}\\[0.15cm]
+      \large
+      \textbf{Status of Patent, if any:} Applied / Draft Pending\\[0.15cm]
+      \textbf{Patent No.:} Draft Phase (Indian Patent Office)\\[0.15cm]
+      \textbf{Application Domain:} AI-Based Inspection, Quality, Safety \& Smart Factories / Smart Manufacturing\\[0.25cm]
+      \textbf{Previous funding received/ Applied for this technology, if any:}
+      \begin{itemize}[leftmargin=1.2em,itemsep=0.3em]
+        \item \textbf{Amount:} INR 0 (100\% Self-Funded R\&D)
+        \item \textbf{Agency/Entity:} N/A
+        \item \textbf{Funding Objective:} TRL 5 prototype validation
+      \end{itemize}
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+\end{minipage}
+
+\slidebreak
+
+% ==================== SLIDE 4 ====================
+\slideheader{Novelty of this technology over other available options in the market}
+\begin{minipage}[t]{0.48\textwidth}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{1. Hardware Security Module (HSM) ECDSA Signing}}\\[0.12cm]
+      \large Microchip ATECC608B executes ECDSA P-256 state signing directly on the edge node, rendering physical microprobing \& payload tampering impossible.
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+  \vspace*{0.3cm}
+  
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{2. Tri-Protocol Wireless Stack Integration}}\\[0.12cm]
+      \large Unifies long-range LoRaWAN (15 km), local nRF24 mesh, and Private 5G URLLC ($<1$ ms) under a single zero-trust hardware architecture.
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{3. Sovereign Vishvasya NBF Lite Blockchain}}\\[0.12cm]
+      \large Native integration with MeitY's National Blockchain Framework running Hyperledger Fabric smart contract chaincode (\texttt{pico2w\_sensor\_cc}).
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+  \vspace*{0.3cm}
+
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{4. Non-Chinese Silicon Supply Chain Sovereignty}}\\[0.12cm]
+      \large 100\% non-Chinese active silicon BOM (RP2040, ATECC608B, SX1262, nRF24L01+, Qualcomm 5G) ensuring national data security.
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+\end{minipage}
+
+\slidebreak
+
+% ==================== SLIDE 5 ====================
+\slideheader{National and International Competitors}
+\vspace*{0.1cm}
+\begin{table}[h]
+  \centering
+  \large
+  \setlength{\tabcolsep}{8pt}
+  \renewcommand{\arraystretch}{1.35}
+  \begin{tabular}{p{4.2cm} p{5.5cm} p{5.5cm} p{5.0cm}}
+    \toprule
+    \rowcolor{ihfcblue}
+    \color{white}\textbf{Feature / Metric} & \color{white}\textbf{Our Solution (Pico2W + NBF)} & \color{white}\textbf{Siemens MindSphere / AWS} & \color{white}\textbf{Legacy PLC / SCADA} \\
+    \midrule
+    \textbf{Data Integrity} & \textbf{HSM Cryptographic Blockchain} & Cloud Database / TLS Only & Centralized SQL (Editable) \\
+    \rowcolor{lightbg}
+    \textbf{Hardware Cost} & \textbf{Low (~INR 1,500 / node)} & High (>INR 1.2 Lakhs / gateway) & Moderate (~INR 45,000 / PLC) \\
+    \textbf{National Alignment} & \textbf{Vishvasya NBF Lite (MeitY)} & Foreign Proprietary Cloud & Local Proprietary Protocol \\
+    \rowcolor{lightbg}
+    \textbf{Silicon Sovereignty} & \textbf{100\% Non-Chinese Silicon BOM} & Mixed Global Components & Unknown Silicon Origin \\
+    \textbf{Latency / Safety} & \textbf{Private 5G URLLC ($<1$ ms)} & Standard Cloud (>50 ms) & Local Hardwired Bus \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\slidebreak
+
+% ==================== SLIDE 6 ====================
+\slideheader{Commercial Potential and Market Demand}
+\begin{minipage}[t]{0.48\textwidth}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{Applications and Target Beneficiaries}}\\[0.12cm]
+      \large
+      \begin{itemize}[leftmargin=1.2em,itemsep=0.35em]
+        \item Automotive Component Manufacturers
+        \item MSME Machine Shops \& Tooling Units
+        \item Textile Mills \& Chemical Processing Plants
+        \item Environmental \& Safety Regulatory Bodies
+      \end{itemize}
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+  \vspace*{0.25cm}
+  
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{Market Demand \& Growth}}\\[0.12cm]
+      \large Global Industry 5.0 \& Cyber-Physical Systems Market projected to exceed \textbf{\$350 Billion by 2030}; Indian IIoT expanding at \textbf{22\% CAGR}.
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \fcolorbox{ihfcred}{white}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcred} \textbf{Commercial Potential Questions}}\\[0.12cm]
+      \large
+      \textbf{Potential Takers?}
+      \begin{itemize}[leftmargin=1.2em,itemsep=0.15em]
+        \item Industrial OEMs, Factory System Integrators, Cobotics Manufacturers.
+      \end{itemize}
+      \vspace*{0.12cm}
+      \textbf{Different Applications?}
+      \begin{itemize}[leftmargin=1.2em,itemsep=0.15em]
+        \item Human-Cobot Safety Interlocks, Toxic Effluent Logging, Quality Inspection.
+      \end{itemize}
+      \vspace*{0.12cm}
+      \textbf{Duration to reach TRL 9:}
+      \begin{itemize}[leftmargin=1.2em,itemsep=0.15em]
+        \item \textbf{18–24 Months} for full field certification \& market deployment.
+      \end{itemize}
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+\end{minipage}
+
+\slidebreak
+
+% ==================== SLIDE 7 ====================
+\slideheader{Milestone with timelines}
+\vspace*{0.1cm}
+\begin{table}[h]
+  \centering
+  \large
+  \setlength{\tabcolsep}{10pt}
+  \renewcommand{\arraystretch}{1.45}
+  \begin{tabular}{c p{4.5cm} p{13.0cm}}
+    \toprule
+    \rowcolor{ihfcblue}
+    \color{white}\textbf{Milestone} & \color{white}\textbf{Timeline} & \color{white}\textbf{Key Deliverables \& Objectives} \\
+    \midrule
+    \textbf{Phase 1} & \textbf{Months 1--6} & Hardware Security Module (ATECC608B) \& Multi-RF PCB Design; SX1262 LoRaWAN and nRF24 stack integration. \\
+    \rowcolor{lightbg}
+    \textbf{Phase 2} & \textbf{Months 7--12} & Industrial Gateway Server \& Vishvasya NBF Lite Chaincode (\texttt{pico2w\_sensor\_cc}) optimization. \\
+    \textbf{Phase 3} & \textbf{Months 13--18} & Enterprise React DApp UI Deployment \& Field Trials at CMTI and Tech Mahindra Smart Factory Testbeds. \\
+    \rowcolor{lightbg}
+    \textbf{Phase 4} & \textbf{Months 19--24} & 100-Node Stress Testing, Third-Party CERT-In Cybersecurity Audit \& Full Commercialization (TRL 9). \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\slidebreak
+
+% ==================== SLIDE 8 ====================
+\slideheader{Details of Collaborating Partner and Investment Strategy}
+\fcolorbox{boxborder}{lightbg}{
+  \begin{minipage}{0.97\textwidth}
+    \vspace*{0.12cm}
+    {\large \color{ihfcblue} \textbf{Funding History \& Current Status}}\\[0.12cm]
+    \large No external private investment, venture capital, or corporate funding has been raised for this project till now. The development has largely progressed through grant support and internal efforts, with a focus on building a strong technical foundation before moving toward large-scale funding.
+    \vspace*{0.12cm}
+  \end{minipage}
+}
+
+\vspace*{0.4cm}
+
+\fcolorbox{ihfcred}{white}{
+  \begin{minipage}{0.97\textwidth}
+    \vspace*{0.12cm}
+    {\large \color{ihfcred} \textbf{Partnership \& Scale-Up Roadmap}}\\[0.12cm]
+    \large
+    \begin{itemize}[leftmargin=1.5em,itemsep=0.5em]
+      \item \textbf{Industrial Testbed Synergies:} Partnering with CMTI (Central Manufacturing Technology Institute) \& Tech Mahindra innovation labs for real-world pilot deployments.
+      \item \textbf{IHFC IIT Delhi Ecosystem Integration:} Leveraging IHFC's mentor network, robotics testbeds, and corporate partner ecosystem for direct commercial onboarding without equity dilution.
+    \end{itemize}
+    \vspace*{0.12cm}
+  \end{minipage}
+}
+
+\slidebreak
+
+% ==================== SLIDE 9 ====================
+\slideheader{Team Details}
+\begin{minipage}[t]{0.48\textwidth}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{Management Team}}\\[0.15cm]
+      \begin{itemize}[leftmargin=1.2em,itemsep=0.3em]
+        \item \textbf{Dr. C. Mathiazhagan} – Managing Director. Ph.D. in Aerospace Engineering (IISc Bangalore) with 25+ years experience in embedded systems, robotics, and international collaborations.
+        \item \textbf{Dr. M. M. Devarajan} – Director, Operations and Finance. Oversees operational execution, financial governance, compliance, and sustainable growth.
+        \item \textbf{Mr. S. Parthasarathi} – Director, Technology (Embedded Systems Division). Leads embedded hardware architecture and firmware development for mission‑critical platforms.
+        \item \textbf{Mr. M. A. Ganesh} – Director, Technology (Intelligent Systems Division). Heads intelligent systems development, edge AI integration, and autonomous control logic.
+      \end{itemize}
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{Team Photos}}\\[0.15cm]
+      \begin{center}
+        \includegraphics[width=0.45\textwidth]{assets/img/ourteam/1_mathiazhagan.png}\\[0.2cm]
+        \includegraphics[width=0.45\textwidth]{assets/img/ourteam/2_devarajan.png}\\[0.2cm]
+        \includegraphics[width=0.45\textwidth]{assets/img/ourteam/3_parthasarahi.png}\\[0.2cm]
+        \includegraphics[width=0.45\textwidth]{assets/img/ourteam/4_ganesh.png}
+      \end{center}
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+\end{minipage}
+
+\slidebreak
+
+% ==================== SLIDE 10 ====================
+\slideheader{Quarterly Investment Details}
+\vspace*{0.1cm}
+\begin{table}[h]
+  \centering
+  \large
+  \setlength{\tabcolsep}{12pt}
+  \renewcommand{\arraystretch}{1.45}
+  \begin{tabular}{p{5.5cm} c c c c r}
+    \toprule
+    \rowcolor{ihfcblue}
+    \color{white}\textbf{Budget Heads} & \color{white}\textbf{6 months} & \color{white}\textbf{6 months} & \color{white}\textbf{6 months} & \color{white}\textbf{6 months} & \color{white}\textbf{Total (Lakhs)} \\
+    \midrule
+    \textbf{Equipment} & INR 50.0 L & INR 25.0 L & INR 15.0 L & INR 8.0 L & \textbf{INR 98.0 L (49.2\%)} \\
+    \rowcolor{lightbg}
+    \textbf{Manpower} & INR 8.0 L & INR 8.0 L & INR 8.0 L & INR 8.0 L & \textbf{INR 32.0 L (16.1\%)} \\
+    \textbf{Consumables} & INR 12.0 L & INR 13.0 L & INR 12.0 L & INR 8.0 L & \textbf{INR 45.0 L (22.6\%)} \\
+    \rowcolor{lightbg}
+    \textbf{Contingency} & INR 2.5 L & INR 2.5 L & INR 2.5 L & INR 2.5 L & \textbf{INR 10.0 L (5.1\%)} \\
+    \textbf{Travel} & INR 2.0 L & INR 3.0 L & INR 2.5 L & INR 2.5 L & \textbf{INR 10.0 L (5.0\%)} \\
+    \midrule
+    \rowcolor{lightbg}
+    \textbf{\color{ihfcblue}Total} & \textbf{INR 74.5 L} & \textbf{INR 51.5 L} & \textbf{INR 40.0 L} & \textbf{INR 29.0 L} & \textbf{\color{ihfcred}INR 195.0 L} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\slidebreak
+
+% ==================== SLIDE 11 ====================
+\slideheader{Business Plan/Commercialization Strategy}
+\begin{minipage}[t]{0.48\textwidth}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{Monetization \& Revenue Streams}}\\[0.12cm]
+      \large
+      \begin{itemize}[leftmargin=1.2em,itemsep=0.5em]
+        \item \textbf{Hardware Node Sales:} Turnkey IP67 RP2040/ATECC608B WSN node boxes.
+        \item \textbf{SaaS Software Subscriptions:} Monthly NBF Lite transaction verification \& monitoring fee per gateway.
+        \item \textbf{OEM Integration Services:} Custom chaincode and sensor interface development for factory equipment builders.
+      \end{itemize}
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \fcolorbox{boxborder}{lightbg}{
+    \begin{minipage}{0.95\textwidth}
+      \vspace*{0.12cm}
+      {\large \color{ihfcblue} \textbf{Go-To-Market (GTM) Plan}}\\[0.12cm]
+      \large
+      \begin{itemize}[leftmargin=1.2em,itemsep=0.5em]
+        \item \textbf{Phase 1 (Months 1-12):} Pilot deployments across 3 major industrial clusters (NCR, Pune, Bengaluru).
+        \item \textbf{Phase 2 (Months 13-18):} Strategic partnership with industrial automation integrators.
+        \item \textbf{Phase 3 (Months 19-24):} Commercial scale-up to 50+ manufacturing plants across India.
+      \end{itemize}
+      \vspace*{0.12cm}
+    \end{minipage}
+  }
+\end{minipage}
+
+\slidebreak
+
+% ==================== SLIDE 12 ====================
+\slideheader{Expectation from IHFC}
+\begin{itemize}[leftmargin=1.5em,labelsep=0.8em,itemsep=1.2em]
+  \item {\Large \color{ihfcblue} \textbf{Funds Requirement (If any): Details}}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.4em]
+    \item \large Grant support of \textbf{INR 199 Lakhs (INR 1.99 Crore)} over 24 months for equipment acquisition (INR 98L), consumables/pilots (INR 45L), manpower (INR 32L), and cybersecurity audits (INR 14L).
+  \end{itemize}
+
+  \item {\Large \color{ihfcblue} \textbf{Mentorship required (If any): Define}}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.4em]
+    \item \large Specialized technical mentorship from IIT Delhi faculty in Cyber-Physical Security, Robotics \& Industry 5.0 standards.
+  \end{itemize}
+
+  \item {\Large \color{ihfcblue} \textbf{Space and Ecosystem required (If any): Define}}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.4em]
+    \item \large Incubation support at IHFC IIT Delhi, access to advanced testing labs, hardware prototyping facilities, and industry connection platforms.
+  \end{itemize}
+
+  \item {\Large \color{ihfcblue} \textbf{Commercialisation: Define your role?}}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.4em]
+    \item \large Industry matchmaking, OEM customer introductions, and technology licensing assistance.
+  \end{itemize}
+\end{itemize}
+
+\slidebreak
+
+% ==================== SLIDE 13 ====================
+\slideheader{Legal framework required for achieving the commercialization of your patent/technology/prototype, if any, Details}
+\begin{itemize}[leftmargin=1.5em,labelsep=0.8em,itemsep=1.2em]
+  \item {\Large \color{ihfcblue} \textbf{Regulatory requirements, ensure compliance with safety standards for Tech Transfer/Licensing}}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.4em]
+    \item \large Compliance with ISO 27001 cybersecurity standards and CPCB/SPCB industrial effluent monitoring protocols.
+    \item \large CERT-In audit certification for secure data transmission to Vishvasya NBF Lite nodes.
+  \end{itemize}
+
+  \item {\Large \color{ihfcblue} \textbf{Status of MoU or agreement, if any}}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.4em]
+    \item \large Initial discussions in progress with partner testbeds (CMTI / Industrial MSME manufacturing units).
+  \end{itemize}
+
+  \item {\Large \color{ihfcblue} \textbf{Agreement with Investors (Ip, Equity Sharing Etc.)}}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.4em]
+    \item \large Clean equity structure (100\% founder-owned); IP owned by startup with standard grant licensing framework with IHFC IIT Delhi.
+  \end{itemize}
+\end{itemize}
+
+\slidebreak
+
+% ==================== SLIDE 14 ====================
+\slideheader{Publications from this technology/prototype/patent, if any}
+\vspace*{0.2cm}
+\fcolorbox{boxborder}{lightbg}{
+  \begin{minipage}{0.97\textwidth}
+    \vspace*{0.15cm}
+    {\large \color{ihfcblue} \textbf{Research Publications \& IP Portfolio}}\\[0.15cm]
+    \large
+    \begin{enumerate}[leftmargin=1.5em,itemsep=1.1em]
+      \item \textbf{Journal Manuscript (In Preparation):}\\
+      \textit{"Hardware-Encrypted (HSM) Multi-Protocol Telemetry for Sovereign National Blockchain Frameworks"} (Targeting \textit{IEEE Transactions on Industrial Informatics}).
+      
+      \item \textbf{Conference Presentation:}\\
+      Presented conceptual architecture at the National Cyber-Physical Systems \& Industry 5.0 Innovation Symposium.
+      
+      \item \textbf{Patent Filings:}\\
+      Core patent application drafted covering multi-protocol edge telemetry state hashing \& zero-trust NBF chaincode linkage.
+    \end{enumerate}
+    \vspace*{0.15cm}
+  \end{minipage}
+}
+
+\slidebreak
+
+% ==================== SLIDE 15 ====================
+\slideheader{Required Information}
+\vspace*{0.1cm}
+\begin{table}[h]
+  \centering
+  \normalsize
+  \setlength{\tabcolsep}{8pt}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{c p{6.5cm} p{13.0cm}}
+    \toprule
+    \rowcolor{ihfcblue}
+    \color{white}\textbf{S.No.} & \color{white}\textbf{Questions} & \color{white}\textbf{Answers} \\
+    \midrule
+    \textbf{1} & No. of Inventors & 3 \\
+    \rowcolor{lightbg}
+    \textbf{2} & Total Market Size & \$350+ Billion Global Industry 5.0 \& Cyber-Physical Systems Market \\
+    \textbf{3} & Novelty in this Idea & Hardware-Encrypted (HSM) multi-protocol telemetry natively linked to Vishvasya NBF Lite for sub-millisecond human-cobot safety \& zero-trust auditability. \\
+    \rowcolor{lightbg}
+    \textbf{4} & Funding till now & INR 0 (Self-funded TRL 5 functional prototype) \\
+    \textbf{5} & Patent Filed(Date and Number) & Drafted / In Process \\
+    \rowcolor{lightbg}
+    \textbf{6} & Patent Granted & No \\
+    \textbf{7} & Category: General/SC/ST/OBC & General / MSME / R\&D Startup \\
+    \rowcolor{lightbg}
+    \textbf{8} & Expectation from IHFC(in lacs) & \textbf{199 Lacs (INR 1.99 Crore)} \\
+    \textbf{9} & Mentor; Name, Designation, Affiliation, email ID and Phone Number & IIT Delhi / Domain Expert Mentor (To be assigned by IHFC) \\
+    \rowcolor{lightbg}
+    \textbf{10} & Contribution of Mentor in Product(Individual Contribution) & Technical guidance on Cyber-Physical System safety protocols \& NBF architecture design. \\
+    \textbf{11} & Video Attached(Yes/No) & \textbf{Yes} (Demo showcasing live dashboard, 5G latency, \& Pico 2 W telemetry transactions). \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\end{document}
