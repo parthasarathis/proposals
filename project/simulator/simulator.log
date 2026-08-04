@@ -460325,3 +460325,171 @@ Press Ctrl+C to stop.
 [08:19:49] ✅ PICO2W-WATER-001 | pH:7.46 Turb:5.0 NTU | TxHash: 0x15745f36e43e... | Block #933821
 [08:19:49] ✅ PICO2W-WATER-002 | pH:6.48 Turb:13.13 NTU | TxHash: 0xb964c399b9a3... | Block #933822
 [08:19:53] ✅ PICO2W-ENV-001 | Temp:24.6°C AQI:35 | TxHash: 0x0bb7c3af4b70... | Block #933827
+[08:19:53] ✅ PICO2W-ENV-002 | Temp:27.0°C AQI:82 | TxHash: 0xa9b5d9e77145... | Block #933828
+[08:19:53] ✅ PICO2W-WATER-001 | pH:7.13 Turb:3.34 NTU | TxHash: 0xe066900d0482... | Block #933829
+[08:19:53] ✅ PICO2W-WATER-002 | pH:6.61 Turb:13.2 NTU | TxHash: 0x4cfac7692daf... | Block #933830
+[08:19:57] ✅ PICO2W-ENV-001 | Temp:22.6°C AQI:33 | TxHash: 0x48ae5baf3e6a... | Block #933835
+[08:19:57] ✅ PICO2W-ENV-002 | Temp:29.3°C AQI:80 | TxHash: 0x68c296ec4a21... | Block #933836
+[08:19:57] ✅ PICO2W-WATER-001 | pH:7.56 Turb:4.98 NTU | TxHash: 0x6e248808e0c5... | Block #933837
+[08:19:57] ✅ PICO2W-WATER-002 | pH:6.63 Turb:13.0 NTU | TxHash: 0x0dd1b82f8293... | Block #933838
+[08:20:01] ✅ PICO2W-ENV-001 | Temp:22.8°C AQI:30 | TxHash: 0x8328aed8dd0e... | Block #933843
+[08:20:01] ✅ PICO2W-ENV-002 | Temp:28.8°C AQI:85 | TxHash: 0x3626251441c7... | Block #933844
+[08:20:01] ✅ PICO2W-WATER-001 | pH:7.26 Turb:3.84 NTU | TxHash: 0x7a6021d31629... | Block #933845
+[08:20:01] ✅ PICO2W-WATER-002 | pH:6.29 Turb:12.97 NTU | TxHash: 0xd4f03cb30337... | Block #933846
+[08:20:05] ✅ PICO2W-ENV-001 | Temp:22.7°C AQI:40 | TxHash: 0x9c045023db0f... | Block #933851
+[08:20:05] ✅ PICO2W-ENV-002 | Temp:27.3°C AQI:89 | TxHash: 0xe45d11ead2f5... | Block #933852
+[08:20:05] ✅ PICO2W-WATER-001 | pH:7.04 Turb:3.93 NTU | TxHash: 0xc28e51520ba8... | Block #933853
+[08:20:05] ✅ PICO2W-WATER-002 | pH:6.22 Turb:12.76 NTU | TxHash: 0xea79b90c5d9c... | Block #933854
+[08:20:09] ✅ PICO2W-ENV-001 | Temp:24.9°C AQI:35 | TxHash: 0xc6672e72da87... | Block #933859
+[08:20:09] ✅ PICO2W-ENV-002 | Temp:29.5°C AQI:80 | TxHash: 0x16c2ecedecf2... | Block #933860
+[08:20:09] ✅ PICO2W-WATER-001 | pH:7.22 Turb:4.61 NTU | TxHash: 0x9ff997a0ff5a... | Block #933861
+[08:20:09] ✅ PICO2W-WATER-002 | pH:6.4 Turb:13.52 NTU | TxHash: 0x014dc7b817d9... | Block #933862
+[08:20:13] ✅ PICO2W-ENV-001 | Temp:25.1°C AQI:30 | TxHash: 0x3c1158599b0a... | Block #933867
+[08:20:13] ✅ PICO2W-ENV-002 | Temp:27.6°C AQI:84 | TxHash: 0xb97405ff4b69... | Block #933868
+[08:20:13] ✅ PICO2W-WATER-001 | pH:7.2 Turb:4.29 NTU | TxHash: 0xae2b92396606... | Block #933869
+[08:20:13] ✅ PICO2W-WATER-002 | pH:6.6 Turb:13.71 NTU | TxHash: 0x9d33f0e1afaa... | Block #933870
+[08:20:17] ✅ PICO2W-ENV-001 | Temp:22.8°C AQI:39 | TxHash: 0x01d98b5d92c0... | Block #933875
+[08:20:17] ✅ PICO2W-ENV-002 | Temp:29.4°C AQI:84 | TxHash: 0x17d272d1787b... | Block #933876
+[08:20:17] ✅ PICO2W-WATER-001 | pH:7.27 Turb:4.84 NTU | TxHash: 0x56beded8a26c... | Block #933877
+[08:20:17] ✅ PICO2W-WATER-002 | pH:6.67 Turb:12.26 NTU | TxHash: 0x579b02f186f5... | Block #933878
+[08:20:22] ✅ PICO2W-ENV-001 | Temp:24.9°C AQI:32 | TxHash: 0xe7b0136d097a... | Block #933883
+[08:20:22] ✅ PICO2W-ENV-002 | Temp:29.5°C AQI:86 | TxHash: 0x690ecd498e55... | Block #933884
+[08:20:22] ✅ PICO2W-WATER-001 | pH:7.12 Turb:3.41 NTU | TxHash: 0x6e814348f1ae... | Block #933885
+[08:20:22] ✅ PICO2W-WATER-002 | pH:6.63 Turb:12.7 NTU | TxHash: 0xbafbf66873ec... | Block #933886
+[08:20:26] ✅ PICO2W-ENV-001 | Temp:25.4°C AQI:35 | TxHash: 0xcfdc6d84de2d... | Block #933891
+[08:20:26] ✅ PICO2W-ENV-002 | Temp:29.7°C AQI:85 | TxHash: 0x18d4b18e5c2d... | Block #933892
+[08:20:26] ✅ PICO2W-WATER-001 | pH:7.58 Turb:4.13 NTU | TxHash: 0x030487f7cca2... | Block #933893
+[08:20:26] ✅ PICO2W-WATER-002 | pH:6.56 Turb:13.96 NTU | TxHash: 0xb96d486230ad... | Block #933894
+[08:20:30] ✅ PICO2W-ENV-001 | Temp:24.0°C AQI:40 | TxHash: 0xdc0d60438df0... | Block #933899
+[08:20:30] ✅ PICO2W-ENV-002 | Temp:28.8°C AQI:88 | TxHash: 0xc21be3638be3... | Block #933900
+[08:20:30] ✅ PICO2W-WATER-001 | pH:7.03 Turb:2.81 NTU | TxHash: 0x5c0dc70bcdb9... | Block #933901
+[08:20:30] ✅ PICO2W-WATER-002 | pH:6.49 Turb:13.67 NTU | TxHash: 0xda41b3dee0f9... | Block #933902
+[08:20:34] ✅ PICO2W-ENV-001 | Temp:24.1°C AQI:37 | TxHash: 0x8cb8d9e6bfa6... | Block #933907
+[08:20:34] ✅ PICO2W-ENV-002 | Temp:27.8°C AQI:88 | TxHash: 0x0c4f89cb53ba... | Block #933908
+[08:20:34] ✅ PICO2W-WATER-001 | pH:7.17 Turb:3.5 NTU | TxHash: 0x7224e79e4766... | Block #933909
+[08:20:34] ✅ PICO2W-WATER-002 | pH:6.6 Turb:12.5 NTU | TxHash: 0xf3e813405537... | Block #933910
+[08:20:38] ✅ PICO2W-ENV-001 | Temp:25.4°C AQI:36 | TxHash: 0x6f4a59d7a840... | Block #933915
+[08:20:38] ✅ PICO2W-ENV-002 | Temp:29.0°C AQI:83 | TxHash: 0x94c75746dd58... | Block #933916
+[08:20:38] ✅ PICO2W-WATER-001 | pH:7.24 Turb:3.58 NTU | TxHash: 0x335cf01cca9d... | Block #933917
+[08:20:38] ✅ PICO2W-WATER-002 | pH:6.45 Turb:12.37 NTU | TxHash: 0xb6cec628f99c... | Block #933918
+[08:20:42] ✅ PICO2W-ENV-001 | Temp:23.7°C AQI:39 | TxHash: 0xdb2c1511112d... | Block #933923
+[08:20:42] ✅ PICO2W-ENV-002 | Temp:28.1°C AQI:89 | TxHash: 0xe40289859324... | Block #933924
+[08:20:42] ✅ PICO2W-WATER-001 | pH:7.48 Turb:3.43 NTU | TxHash: 0xcb4d348a528f... | Block #933925
+[08:20:42] ✅ PICO2W-WATER-002 | pH:6.11 Turb:13.66 NTU | TxHash: 0x25676ecdfb29... | Block #933926
+[08:20:46] ✅ PICO2W-ENV-001 | Temp:24.1°C AQI:39 | TxHash: 0xa0dc3f256c7b... | Block #933931
+[08:20:46] ✅ PICO2W-ENV-002 | Temp:29.0°C AQI:87 | TxHash: 0xcf9667ffb0f5... | Block #933932
+[08:20:46] ✅ PICO2W-WATER-001 | pH:7.2 Turb:3.46 NTU | TxHash: 0xf01836fdb1f4... | Block #933933
+[08:20:46] ✅ PICO2W-WATER-002 | pH:6.65 Turb:11.54 NTU | TxHash: 0xb6edfd0d5b5f... | Block #933934
+[08:20:50] ✅ PICO2W-ENV-001 | Temp:24.5°C AQI:31 | TxHash: 0xde896e9e20dc... | Block #933939
+[08:20:50] ✅ PICO2W-ENV-002 | Temp:28.2°C AQI:80 | TxHash: 0x6263e30ed197... | Block #933940
+[08:20:50] ✅ PICO2W-WATER-001 | pH:7.56 Turb:4.97 NTU | TxHash: 0x1c1354b6557b... | Block #933941
+[08:20:50] ✅ PICO2W-WATER-002 | pH:6.4 Turb:11.87 NTU | TxHash: 0xd17ba6d6f967... | Block #933942
+[08:20:54] ✅ PICO2W-ENV-001 | Temp:23.1°C AQI:30 | TxHash: 0x441a11423475... | Block #933947
+[08:20:54] ✅ PICO2W-ENV-002 | Temp:29.2°C AQI:88 | TxHash: 0x13b22e7eb5d4... | Block #933948
+[08:20:54] ✅ PICO2W-WATER-001 | pH:7.03 Turb:4.2 NTU | TxHash: 0x48be81a3d77d... | Block #933949
+[08:20:54] ✅ PICO2W-WATER-002 | pH:6.45 Turb:12.37 NTU | TxHash: 0x84c70ef35e05... | Block #933950
+[08:20:58] ✅ PICO2W-ENV-001 | Temp:23.9°C AQI:36 | TxHash: 0x89778ccfeebf... | Block #933955
+[08:20:58] ✅ PICO2W-ENV-002 | Temp:29.2°C AQI:88 | TxHash: 0x45e0e35373b1... | Block #933956
+[08:20:58] ✅ PICO2W-WATER-001 | pH:7.22 Turb:4.3 NTU | TxHash: 0x9a250066e1ad... | Block #933957
+[08:20:58] ✅ PICO2W-WATER-002 | pH:6.19 Turb:12.41 NTU | TxHash: 0x5d5e18f6b0c9... | Block #933958
+[08:21:02] ✅ PICO2W-ENV-001 | Temp:24.1°C AQI:34 | TxHash: 0x8370806bcbf2... | Block #933963
+[08:21:02] ✅ PICO2W-ENV-002 | Temp:29.2°C AQI:80 | TxHash: 0xe866ebe29b6f... | Block #933964
+[08:21:02] ✅ PICO2W-WATER-001 | pH:7.37 Turb:5.22 NTU | TxHash: 0x6c1f44c1e19b... | Block #933965
+[08:21:02] ✅ PICO2W-WATER-002 | pH:6.23 Turb:11.72 NTU | TxHash: 0x4157b98f115c... | Block #933966
+[08:21:06] ✅ PICO2W-ENV-001 | Temp:24.7°C AQI:33 | TxHash: 0x0e2ad6e85cf8... | Block #933971
+[08:21:06] ✅ PICO2W-ENV-002 | Temp:29.3°C AQI:89 | TxHash: 0xea44cdb5000a... | Block #933972
+[08:21:06] ✅ PICO2W-WATER-001 | pH:7.4 Turb:3.11 NTU | TxHash: 0x4d9618bddfa3... | Block #933973
+[08:21:06] ✅ PICO2W-WATER-002 | pH:6.19 Turb:13.59 NTU | TxHash: 0x68ccc974db49... | Block #933974
+[08:21:10] ✅ PICO2W-ENV-001 | Temp:24.8°C AQI:30 | TxHash: 0x537992fd0a78... | Block #933979
+[08:21:10] ✅ PICO2W-ENV-002 | Temp:28.9°C AQI:87 | TxHash: 0x3cf59849000a... | Block #933980
+[08:21:10] ✅ PICO2W-WATER-001 | pH:7.6 Turb:4.65 NTU | TxHash: 0xc7d6b8f9910d... | Block #933981
+[08:21:10] ✅ PICO2W-WATER-002 | pH:6.67 Turb:12.14 NTU | TxHash: 0x2a13f7ed1a2d... | Block #933982
+[08:21:14] ✅ PICO2W-ENV-001 | Temp:25.4°C AQI:33 | TxHash: 0x060592890015... | Block #933987
+[08:21:14] ✅ PICO2W-ENV-002 | Temp:29.8°C AQI:84 | TxHash: 0xcc06f6694079... | Block #933988
+[08:21:14] ✅ PICO2W-WATER-001 | pH:7.36 Turb:2.88 NTU | TxHash: 0xe5253c49d670... | Block #933989
+[08:21:14] ✅ PICO2W-WATER-002 | pH:6.61 Turb:13.64 NTU | TxHash: 0xa822620bc9c5... | Block #933990
+[08:21:18] ✅ PICO2W-ENV-001 | Temp:24.4°C AQI:40 | TxHash: 0xba218679ed50... | Block #933995
+[08:21:18] ✅ PICO2W-ENV-002 | Temp:27.8°C AQI:88 | TxHash: 0x593a85f69ce4... | Block #933996
+[08:21:18] ✅ PICO2W-WATER-001 | pH:7.08 Turb:3.29 NTU | TxHash: 0x8c17ae65edc8... | Block #933997
+[08:21:18] ✅ PICO2W-WATER-002 | pH:6.32 Turb:13.22 NTU | TxHash: 0x651b594bf791... | Block #933998
+[08:21:22] ✅ PICO2W-ENV-001 | Temp:24.0°C AQI:32 | TxHash: 0xcbc718755990... | Block #934003
+[08:21:22] ✅ PICO2W-ENV-002 | Temp:28.3°C AQI:83 | TxHash: 0xef54dd447449... | Block #934004
+[08:21:22] ✅ PICO2W-WATER-001 | pH:7.56 Turb:4.1 NTU | TxHash: 0x2f618ada28d2... | Block #934005
+[08:21:22] ✅ PICO2W-WATER-002 | pH:6.22 Turb:12.82 NTU | TxHash: 0xe9661b4a1f64... | Block #934006
+[08:21:26] ✅ PICO2W-ENV-001 | Temp:22.9°C AQI:35 | TxHash: 0xaa24312f3f48... | Block #934011
+[08:21:26] ✅ PICO2W-ENV-002 | Temp:28.6°C AQI:88 | TxHash: 0x6feef62c611f... | Block #934012
+[08:21:26] ✅ PICO2W-WATER-001 | pH:7.22 Turb:3.16 NTU | TxHash: 0x87135dd7d980... | Block #934013
+[08:21:26] ✅ PICO2W-WATER-002 | pH:6.62 Turb:11.84 NTU | TxHash: 0xd466c9a45dc4... | Block #934014
+[08:21:30] ✅ PICO2W-ENV-001 | Temp:24.5°C AQI:36 | TxHash: 0xd7035170ad1e... | Block #934019
+[08:21:30] ✅ PICO2W-ENV-002 | Temp:27.5°C AQI:84 | TxHash: 0xa0e93c34ea46... | Block #934020
+[08:21:30] ✅ PICO2W-WATER-001 | pH:7.27 Turb:4.93 NTU | TxHash: 0x0b6bc3c24e46... | Block #934021
+[08:21:30] ✅ PICO2W-WATER-002 | pH:6.11 Turb:13.22 NTU | TxHash: 0xaad7be038b3a... | Block #934022
+[08:21:34] ✅ PICO2W-ENV-001 | Temp:24.1°C AQI:36 | TxHash: 0x80fc1388681a... | Block #934027
+[08:21:34] ✅ PICO2W-ENV-002 | Temp:27.1°C AQI:87 | TxHash: 0x9dbc9c6133f8... | Block #934028
+[08:21:34] ✅ PICO2W-WATER-001 | pH:7.43 Turb:3.42 NTU | TxHash: 0x2991ef24cb38... | Block #934029
+[08:21:34] ✅ PICO2W-WATER-002 | pH:6.13 Turb:12.6 NTU | TxHash: 0x57d0427c481c... | Block #934030
+[08:21:38] ✅ PICO2W-ENV-001 | Temp:23.0°C AQI:38 | TxHash: 0x2f2ec9abefa2... | Block #934035
+[08:21:38] ✅ PICO2W-ENV-002 | Temp:29.2°C AQI:88 | TxHash: 0x51f8b7961690... | Block #934036
+[08:21:38] ✅ PICO2W-WATER-001 | pH:7.19 Turb:3.07 NTU | TxHash: 0x18e56e73c52e... | Block #934037
+[08:21:38] ✅ PICO2W-WATER-002 | pH:6.53 Turb:13.77 NTU | TxHash: 0x28dcf1fc3ac1... | Block #934038
+[08:21:42] ✅ PICO2W-ENV-001 | Temp:23.3°C AQI:36 | TxHash: 0xf801860e360d... | Block #934043
+[08:21:42] ✅ PICO2W-ENV-002 | Temp:29.4°C AQI:88 | TxHash: 0xb924c4e74641... | Block #934044
+[08:21:42] ✅ PICO2W-WATER-001 | pH:7.17 Turb:4.21 NTU | TxHash: 0x29d417caf46b... | Block #934045
+[08:21:42] ✅ PICO2W-WATER-002 | pH:6.13 Turb:12.81 NTU | TxHash: 0xc375d8329e07... | Block #934046
+[08:21:47] ✅ PICO2W-ENV-001 | Temp:24.7°C AQI:36 | TxHash: 0x5f5a5743ed6e... | Block #934051
+[08:21:47] ✅ PICO2W-ENV-002 | Temp:28.0°C AQI:83 | TxHash: 0x5a0480f813c4... | Block #934052
+[08:21:47] ✅ PICO2W-WATER-001 | pH:7.38 Turb:4.7 NTU | TxHash: 0xb20da00fc07d... | Block #934053
+[08:21:47] ✅ PICO2W-WATER-002 | pH:6.28 Turb:13.29 NTU | TxHash: 0xb73a54132dae... | Block #934054
+[08:21:51] ✅ PICO2W-ENV-001 | Temp:24.9°C AQI:32 | TxHash: 0x9567f3094ff7... | Block #934059
+[08:21:51] ✅ PICO2W-ENV-002 | Temp:28.2°C AQI:83 | TxHash: 0x288c72fecc04... | Block #934060
+[08:21:51] ✅ PICO2W-WATER-001 | pH:7.33 Turb:5.12 NTU | TxHash: 0xe95c52289415... | Block #934061
+[08:21:51] ✅ PICO2W-WATER-002 | pH:6.42 Turb:13.05 NTU | TxHash: 0x781324ce2e75... | Block #934062
+[08:21:55] ✅ PICO2W-ENV-001 | Temp:24.2°C AQI:39 | TxHash: 0xfbbf7236ded0... | Block #934067
+[08:21:55] ✅ PICO2W-ENV-002 | Temp:28.4°C AQI:90 | TxHash: 0x28e94098e183... | Block #934068
+[08:21:55] ✅ PICO2W-WATER-001 | pH:7.33 Turb:3.58 NTU | TxHash: 0x39560ee7541e... | Block #934069
+[08:21:55] ✅ PICO2W-WATER-002 | pH:6.59 Turb:12.02 NTU | TxHash: 0x71949bf98290... | Block #934070
+[08:21:59] ✅ PICO2W-ENV-001 | Temp:23.5°C AQI:40 | TxHash: 0xc62e07362b72... | Block #934075
+[08:21:59] ✅ PICO2W-ENV-002 | Temp:29.3°C AQI:80 | TxHash: 0x090dee54189b... | Block #934076
+[08:21:59] ✅ PICO2W-WATER-001 | pH:7.45 Turb:4.64 NTU | TxHash: 0x76b3a39ba2ff... | Block #934077
+[08:21:59] ✅ PICO2W-WATER-002 | pH:6.33 Turb:12.68 NTU | TxHash: 0xb912b048dc9d... | Block #934078
+[08:22:03] ✅ PICO2W-ENV-001 | Temp:24.0°C AQI:36 | TxHash: 0xc65d4cecd9bf... | Block #934083
+[08:22:03] ✅ PICO2W-ENV-002 | Temp:28.5°C AQI:83 | TxHash: 0xe194bb54cd38... | Block #934084
+[08:22:03] ✅ PICO2W-WATER-001 | pH:7.18 Turb:3.79 NTU | TxHash: 0x5a29dee78001... | Block #934085
+[08:22:03] ✅ PICO2W-WATER-002 | pH:6.42 Turb:13.66 NTU | TxHash: 0x622636d9e506... | Block #934086
+[08:22:07] ✅ PICO2W-ENV-001 | Temp:25.2°C AQI:34 | TxHash: 0xa3affd2626c6... | Block #934091
+[08:22:07] ✅ PICO2W-ENV-002 | Temp:29.9°C AQI:87 | TxHash: 0x24febef8b8b7... | Block #934092
+[08:22:07] ✅ PICO2W-WATER-001 | pH:7.03 Turb:2.9 NTU | TxHash: 0xb3d0ac59ffb1... | Block #934093
+[08:22:07] ✅ PICO2W-WATER-002 | pH:6.39 Turb:13.0 NTU | TxHash: 0x25a803c7ae37... | Block #934094
+[08:22:11] ✅ PICO2W-ENV-001 | Temp:24.1°C AQI:37 | TxHash: 0x9eea3956d943... | Block #934099
+[08:22:11] ✅ PICO2W-ENV-002 | Temp:30.0°C AQI:80 | TxHash: 0x9ce74a0e0c59... | Block #934100
+[08:22:11] ✅ PICO2W-WATER-001 | pH:7.24 Turb:4.02 NTU | TxHash: 0xc4f2794c1d75... | Block #934101
+[08:22:11] ✅ PICO2W-WATER-002 | pH:6.53 Turb:13.03 NTU | TxHash: 0x63797caa7eb0... | Block #934102
+[08:22:15] ✅ PICO2W-ENV-001 | Temp:24.3°C AQI:34 | TxHash: 0xb46b23e7d8f1... | Block #934107
+[08:22:15] ✅ PICO2W-ENV-002 | Temp:29.3°C AQI:83 | TxHash: 0x62ebb3ea572a... | Block #934108
+[08:22:15] ✅ PICO2W-WATER-001 | pH:7.15 Turb:3.12 NTU | TxHash: 0x3248b29bb0db... | Block #934109
+[08:22:15] ✅ PICO2W-WATER-002 | pH:6.3 Turb:12.15 NTU | TxHash: 0xb1639d052e20... | Block #934110
+[08:22:19] ✅ PICO2W-ENV-001 | Temp:23.2°C AQI:35 | TxHash: 0xb037c9dc4545... | Block #934115
+[08:22:19] ✅ PICO2W-ENV-002 | Temp:27.9°C AQI:89 | TxHash: 0xd684e01c4eda... | Block #934116
+[08:22:19] ✅ PICO2W-WATER-001 | pH:7.23 Turb:4.22 NTU | TxHash: 0x4b40bbfe8ef7... | Block #934117
+[08:22:19] ✅ PICO2W-WATER-002 | pH:6.61 Turb:13.69 NTU | TxHash: 0xcc9b7005569a... | Block #934118
+[08:22:23] ✅ PICO2W-ENV-001 | Temp:23.1°C AQI:30 | TxHash: 0x851658333935... | Block #934123
+[08:22:23] ✅ PICO2W-ENV-002 | Temp:29.5°C AQI:87 | TxHash: 0x83d5e4dec3bd... | Block #934124
+[08:22:23] ✅ PICO2W-WATER-001 | pH:7.03 Turb:4.37 NTU | TxHash: 0x941d9d659faa... | Block #934125
+[08:22:23] ✅ PICO2W-WATER-002 | pH:6.62 Turb:13.66 NTU | TxHash: 0xa6ac56829a96... | Block #934126
+[08:22:27] ✅ PICO2W-ENV-001 | Temp:24.2°C AQI:36 | TxHash: 0xeb9804e4c8f4... | Block #934131
+[08:22:27] ✅ PICO2W-ENV-002 | Temp:30.0°C AQI:84 | TxHash: 0xd0a2fe3e13ee... | Block #934132
+[08:22:27] ✅ PICO2W-WATER-001 | pH:7.15 Turb:3.48 NTU | TxHash: 0xab8e5e03c791... | Block #934133
+[08:22:27] ✅ PICO2W-WATER-002 | pH:6.4 Turb:11.83 NTU | TxHash: 0xa77b57efde07... | Block #934134
+[08:22:31] ✅ PICO2W-ENV-001 | Temp:24.5°C AQI:36 | TxHash: 0x51fb14c9e45d... | Block #934139
+[08:22:31] ✅ PICO2W-ENV-002 | Temp:27.2°C AQI:82 | TxHash: 0xb5892384c2c7... | Block #934140
+[08:22:31] ✅ PICO2W-WATER-001 | pH:7.13 Turb:3.17 NTU | TxHash: 0xa2017fc4dc41... | Block #934141
+[08:22:31] ✅ PICO2W-WATER-002 | pH:6.33 Turb:13.28 NTU | TxHash: 0x44c75ac062fb... | Block #934142
+[08:22:35] ✅ PICO2W-ENV-001 | Temp:25.4°C AQI:38 | TxHash: 0x99bbd185f653... | Block #934147
+[08:22:35] ✅ PICO2W-ENV-002 | Temp:29.6°C AQI:85 | TxHash: 0x59bbb17294f1... | Block #934148
+[08:22:35] ✅ PICO2W-WATER-001 | pH:7.49 Turb:3.49 NTU | TxHash: 0xd04a576018ad... | Block #934149
+[08:22:35] ✅ PICO2W-WATER-002 | pH:6.28 Turb:11.68 NTU | TxHash: 0x827a2c3f03eb... | Block #934150
+[08:22:39] ✅ PICO2W-ENV-001 | Temp:25.0°C AQI:33 | TxHash: 0xa642a0d4081e... | Block #934155
+[08:22:39] ✅ PICO2W-ENV-002 | Temp:27.0°C AQI:88 | TxHash: 0x795844b86c7d... | Block #934156
+[08:22:39] ✅ PICO2W-WATER-001 | pH:7.02 Turb:4.89 NTU | TxHash: 0x126ca169b34f... | Block #934157
+[08:22:39] ✅ PICO2W-WATER-002 | pH:6.33 Turb:13.7 NTU | TxHash: 0x192f8eaee9d0... | Block #934158
+[08:22:43] ✅ PICO2W-ENV-001 | Temp:25.3°C AQI:36 | TxHash: 0xcb9e9d8b2704... | Block #934163
