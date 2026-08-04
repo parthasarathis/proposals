@@ -1,0 +1,7 @@
+
+# Large zip archives
+proposals-main.zip
+hexapod_overleaf.zip
+*.zip
+__pycache__/
+*.pyc

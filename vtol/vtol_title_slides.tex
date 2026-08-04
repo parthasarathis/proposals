@@ -1,0 +1,129 @@
+\documentclass[landscape,a4paper,12pt]{article}
+\usepackage[landscape,a4paper,margin=0.4in,top=0.3in,bottom=0.3in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{tikz}
+
+\pagestyle{empty}
+
+% Brand Colors
+\definecolor{ihfcblue}{RGB}{14, 52, 102}
+\definecolor{pagadevcyan}{RGB}{14, 165, 233}
+\definecolor{darkbg}{RGB}{15, 23, 42}
+\definecolor{boxbg}{RGB}{245, 247, 250}
+
+\graphicspath{{d:/proposals/proposals-main/assets/img/}}
+
+\begin{document}
+
+% -------------------------------------------------------------
+% VTOL SLIDE 1: MAIN TITLE INTRO
+% -------------------------------------------------------------
+\begin{center}
+  \vspace*{0.3cm}
+  \begin{minipage}[c]{0.25\textwidth}
+    \raggedright
+    \includegraphics[height=1.8cm,keepaspectratio]{left_side_logo.png}
+  \end{minipage}%
+  \begin{minipage}[c]{0.50\textwidth}
+    \centering
+    \includegraphics[height=2.2cm,keepaspectratio]{pagadev_official_website_logo.png}
+  \end{minipage}%
+  \begin{minipage}[c]{0.25\textwidth}
+    \raggedleft
+    \includegraphics[height=1.8cm,keepaspectratio]{right_side_logo.png}
+  \end{minipage}
+
+  \vspace*{0.4cm}
+  {\color{ihfcblue}\hrule height 2pt}
+  \vspace*{0.8cm}
+
+  {\Huge \color{ihfcblue} \textbf{PAGADEV DEEPTECH PRIVATE LIMITED}}\\[0.4cm]
+  {\Huge \color{ihfcblue} \textbf{Udyog VTOL Autonomous Aerial Platform}}\\[0.4cm]
+  {\Large \color{darkbg} \textbf{Physical Airframe, Embedded Controllers \& Iterative Engineering Evidence}}\\[0.8cm]
+
+  \begin{tcolorbox}[colback=boxbg,colframe=ihfcblue,arc=4mm,width=0.88\textwidth,halign=center]
+    \vspace*{0.2cm}
+    {\large \color{ihfcblue} \textbf{Demonstration Video for IHFC IIT Delhi Commercialization Grant Application}}\\[0.15cm]
+    {\small \color{darkgray} Grant Outlay Request: Rs. 1.90 Crore (190 Lakhs) over 24 Months}
+    \vspace*{0.2cm}
+  \end{tcolorbox}
+\end{center}
+
+\clearpage
+
+% -------------------------------------------------------------
+% VTOL SLIDE 2: HARDWARE & AIRFRAME INTRO
+% -------------------------------------------------------------
+\begin{center}
+  \vspace*{0.2cm}
+  \begin{minipage}[c]{0.30\textwidth}
+    \raggedright
+    \includegraphics[height=1.5cm,keepaspectratio]{pagadev_official_website_logo.png}
+  \end{minipage}%
+  \begin{minipage}[c]{0.70\textwidth}
+    \raggedleft
+    {\Large \color{ihfcblue} \textbf{IHFC Call for Technology Commercialization}}
+  \end{minipage}
+  
+  \vspace*{0.3cm}
+  {\color{ihfcblue}\hrule height 1.8pt}
+  \vspace*{0.8cm}
+
+  {\large \color{pagadevcyan} \textbf{PROTOTYPE DEMONSTRATION 1}}\\[0.2cm]
+  {\Huge \color{ihfcblue} \textbf{Fabricated Airframe \& Embedded Controller Integration}}\\[0.6cm]
+
+  \begin{tcolorbox}[colback=boxbg,colframe=ihfcblue,arc=3mm,width=0.92\textwidth]
+    \vspace*{0.2cm}
+    {\Large \color{ihfcblue} \textbf{Key Prototype Subsystems Displayed:}}\\[0.3cm]
+    \begin{itemize}\setlength\itemsep{0.4em}
+      \item \large \textbf{Lightweight Composite Airframe:} Indigenous structural carbon-fiber geometry.
+      \item \large \textbf{Embedded Control Electronics Bay:} Shielded CAD-packaged avionics enclosure.
+      \item \large \textbf{Modular Component Integration:} Rapid physical assembly and field serviceability.
+    \end{itemize}
+    \vspace*{0.2cm}
+  \end{tcolorbox}
+\end{center}
+
+\clearpage
+
+% -------------------------------------------------------------
+% VTOL SLIDE 3: COMMERCIAL & MILESTONES SUMMARY
+% -------------------------------------------------------------
+\begin{center}
+  \vspace*{0.2cm}
+  \begin{minipage}[c]{0.30\textwidth}
+    \raggedright
+    \includegraphics[height=1.5cm,keepaspectratio]{pagadev_official_website_logo.png}
+  \end{minipage}%
+  \begin{minipage}[c]{0.70\textwidth}
+    \raggedleft
+    {\Large \color{ihfcblue} \textbf{IHFC Call for Technology Commercialization}}
+  \end{minipage}
+  
+  \vspace*{0.3cm}
+  {\color{ihfcblue}\hrule height 1.8pt}
+  \vspace*{0.8cm}
+
+  {\large \color{pagadevcyan} \textbf{COMMERCIAL \& MILESTONE ROADMAP}}\\[0.2cm]
+  {\Huge \color{ihfcblue} \textbf{Commercialization Target \& 24-Month Execution Plan}}\\[0.6cm]
+
+  \begin{tcolorbox}[colback=boxbg,colframe=ihfcblue,arc=3mm,width=0.92\textwidth]
+    \vspace*{0.2cm}
+    {\Large \color{ihfcblue} \textbf{Key Execution Highlights (Rs. 1.90 Crore Grant):}}\\[0.3cm]
+    \begin{itemize}\setlength\itemsep{0.4em}
+      \item \large \textbf{Phase 1 (M1-6):} Aero configuration freeze \& bench test validation (Rs. 69L).
+      \item \large \textbf{Phase 2 (M7-12):} Telemetry integration \& static ground testing (Rs. 52L).
+      \item \large \textbf{Phase 3 (M13-18):} Controlled flight trials \& transition tuning (Rs. 39L).
+      \item \large \textbf{Phase 4 (M19-24):} Repeatable demonstrator build \& DGCA documentation (Rs. 30L).
+    \end{itemize}
+    \vspace*{0.2cm}
+  \end{tcolorbox}
+\end{center}
+
+\end{document}

@@ -1,0 +1,70 @@
+\documentclass[landscape,a4paper,12pt]{article}
+\input{../slide_preamble.tex}
+
+\begin{document}
+\slideheader{National and International Competitors}
+\vspace*{0.1cm}
+
+\begin{noindent}
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \fcolorbox{boxborder}{white}{
+      \begin{minipage}{0.96\textwidth}
+        \vspace*{0.1cm}
+        \centering
+        {\small\color{ihfcblue}\textbf{Flight Controller Packaging Integration}}\\[0.1cm]
+        \photo[width=\linewidth,height=3.4cm,keepaspectratio]{vtol_controller_internal_airframe.jpeg}\\[0.08cm]
+        \captionline{Internal flight computer \& power management shielding}
+        \vspace*{0.1cm}
+      \end{minipage}
+    }
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \fcolorbox{boxborder}{white}{
+      \begin{minipage}{0.96\textwidth}
+        \vspace*{0.1cm}
+        \centering
+        {\small\color{ihfcblue}\textbf{Companion Telemetry \& Sensor Payload}}\\[0.1cm]
+        \photo[width=\linewidth,height=3.4cm,keepaspectratio]{vtol_companion_electronics_telemetry.jpeg}\\[0.08cm]
+        \captionline{Companion computer wiring \& radio telemetry module}
+        \vspace*{0.1cm}
+      \end{minipage}
+    }
+  \end{minipage}
+\end{noindent}
+
+\vspace*{0.3cm}
+
+% Professional Competitor Matrix Table
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{10pt}
+\begin{tabular}{p{3.2cm}p{3.8cm}p{3.8cm}p{3.8cm}}
+  \toprule
+  \rowcolor{ihfcblue}
+  \textbf{\color{white}Dimension} & \textbf{\color{white}Udyog VTOL} & \textbf{\color{white}Imported COTS UAV} & \textbf{\color{white}Academic Prototype}\\
+  \midrule
+  \textbf{Customization} & \textbf{Indigenous, fully modular} & Closed proprietary hardware & Project-specific custom build\\
+  \rowcolor{lightbg}
+  \textbf{Unit Cost} & \textbf{Low-Cost (>60\% Savings)} & High Premium (>Rs 20 Lakhs) & Non-commercial R\&D cost\\
+  \textbf{Supply Chain} & \textbf{Local engineering \& spares} & Foreign vendor dependency & Unscaled academic sourcing\\
+  \rowcolor{lightbg}
+  \textbf{Regulatory Path} & \textbf{DGCA \& WPC Clearance} & Requires foreign ETA clearance & No regulatory compliance\\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace*{0.25cm}
+
+% Full-Width Summary Banner filling dead space
+\fcolorbox{ihfcblue}{lightbg}{
+  \begin{minipage}{0.97\textwidth}
+    \vspace*{0.18cm}
+    \centering
+    {\large\color{ihfcblue}\textbf{Competitive Advantage:}} \normalsize Udyog VTOL bridges the commercialization gap by combining \textbf{low-cost domestic composite manufacturing} with \textbf{direct DGCA type-certification readiness}.
+    \vspace*{0.18cm}
+  \end{minipage}
+}
+
+\end{document}

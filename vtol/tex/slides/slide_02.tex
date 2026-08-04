@@ -1,0 +1,52 @@
+\documentclass[landscape,a4paper,12pt]{article}
+\input{../slide_preamble.tex}
+
+\begin{document}
+\slideheader{Problem to be addressed}
+\vspace*{0.2cm}
+
+\begin{noindent}
+  % Top Section: Left Photo Box \& Right Gap Breakdown
+  \begin{minipage}[t]{0.46\textwidth}
+    \fcolorbox{boxborder}{white}{
+      \begin{minipage}{0.96\textwidth}
+        \vspace*{0.15cm}
+        \centering
+        {\small\color{ihfcblue}\textbf{Physical VTOL Prototype Airframe Build}}\\[0.15cm]
+        \photo[width=0.96\textwidth,height=5.2cm,keepaspectratio]{vtol_prototype_airframe_deployment.jpeg}\\[0.12cm]
+        {\scriptsize\color{gray} Physical aerodynamic scale model and control surface integration}
+        \vspace*{0.15cm}
+      \end{minipage}
+    }
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.51\textwidth}
+    \fcolorbox{boxborder}{lightbg}{
+      \begin{minipage}{0.96\textwidth}
+        \vspace*{0.2cm}
+        {\Large\color{ihfcblue}\bfseries Critical Commercialization Gaps}
+        \begin{itemize}[leftmargin=1.2em,itemsep=0.55em]
+          \item \small \textbf{High Import Burden:} Imported COTS VTOL UAVs cost \textbf{>INR 15--25 Lakhs per unit}, locking domestic users into expensive vendor hardware.
+          \item \small \textbf{Vulnerable Supply Chains:} Field operations face long lead times (8--12 weeks) for foreign replacement parts and airframes.
+          \item \small \textbf{Lack of Indigenous Scale-Up:} Early domestic prototypes fail to reach commercial market due to missing flight telemetry instrumentation and non-repeatable fabrication.
+        \end{itemize}
+        \vspace*{0.2cm}
+      \end{minipage}
+    }
+  \end{minipage}
+\end{noindent}
+
+\vspace*{0.4cm}
+
+% Bottom Full-Width Banner: Fills Lower Whitespace \& Highlights Key Target Specs
+\fcolorbox{ihfcred}{lightbg}{
+  \begin{minipage}{0.97\textwidth}
+    \vspace*{0.2cm}
+    \centering
+    {\large\color{ihfcred}\textbf{Udyog VTOL Strategic Opportunity \& Performance Targets}}\\[0.15cm]
+    \normalsize
+    Converting our physical prototype into a \textbf{documented, DGCA-compliant, field-tested commercial demonstrator} featuring \textbf{2.5 kg payload capacity}, \textbf{60-minute flight endurance}, and \textbf{100\% localized component manufacturing} supported by local R\&D engineering.
+    \vspace*{0.2cm}
+  \end{minipage}
+}
+
+\end{document}

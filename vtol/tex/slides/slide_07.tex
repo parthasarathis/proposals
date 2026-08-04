@@ -1,0 +1,72 @@
+\documentclass[landscape,a4paper,12pt]{article}
+\input{../slide_preamble.tex}
+
+\begin{document}
+\slideheader{Milestone with timelines}
+\vspace*{0.2cm}
+
+% 3 Distinct Milestone Evolution Stage Photos (Padded & Framed)
+\begin{noindent}
+  \begin{minipage}[t]{0.31\textwidth}
+    \centering
+    \fcolorbox{boxborder}{white}{
+      \begin{minipage}{0.96\textwidth}
+        \vspace*{0.1cm}
+        \centering
+        \photo[width=\linewidth,height=3.2cm,keepaspectratio]{vtol_wing_spar_structure.jpeg}\\[0.08cm]
+        {\small\color{ihfcblue}\textbf{Stage 1: Structural Build}}\\[0.04cm]
+        \captionline{Composite wing \& spar fabrication}
+        \vspace*{0.1cm}
+      \end{minipage}
+    }
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.31\textwidth}
+    \centering
+    \fcolorbox{boxborder}{white}{
+      \begin{minipage}{0.96\textwidth}
+        \vspace*{0.1cm}
+        \centering
+        \photo[width=\linewidth,height=3.2cm,keepaspectratio]{vtol_control_surface_assembly.jpeg}\\[0.08cm]
+        {\small\color{ihfcblue}\textbf{Stage 2: Airframe Integration}}\\[0.04cm]
+        \captionline{Control surface \& servo assembly}
+        \vspace*{0.1cm}
+      \end{minipage}
+    }
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.31\textwidth}
+    \centering
+    \fcolorbox{boxborder}{white}{
+      \begin{minipage}{0.96\textwidth}
+        \vspace*{0.1cm}
+        \centering
+        \photo[width=\linewidth,height=3.2cm,keepaspectratio]{vtol_refined_prototype_assembly.jpeg}\\[0.08cm]
+        {\small\color{ihfcblue}\textbf{Stage 3: Flight Demonstrator}}\\[0.04cm]
+        \captionline{Assembled prototype ready for testing}
+        \vspace*{0.1cm}
+      \end{minipage}
+    }
+  \end{minipage}
+\end{noindent}
+
+\vspace*{0.35cm}
+
+% 24-Month Milestone Roadmap Table
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\setlength{\tabcolsep}{14pt}
+\begin{tabular}{cp{3.2cm}p{11.0cm}}
+  \toprule
+  \rowcolor{ihfcblue}
+  \textbf{\color{white}Phase} & \textbf{\color{white}Timeline} & \textbf{\color{white}Key Deliverable \& Technical Objective}\\
+  \midrule
+  \textbf{1} & \textbf{Months 1--6} & Configuration freeze, CAD optimization, structural wing-box analysis, and bench testing.\\
+  \rowcolor{lightbg}
+  \textbf{2} & \textbf{Months 7--12} & Fully integrated prototype, ground propulsion testing, and onboard telemetry instrumentation.\\
+  \textbf{3} & \textbf{Months 13--18} & Controlled hovering flight trials, vertical-to-forward transition tuning, and aerodynamic refinement.\\
+  \rowcolor{lightbg}
+  \textbf{4} & \textbf{Months 19--24} & Repeatable field demonstrator, DGCA flight logs, technical documentation, and pilot readiness.\\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+\end{document}

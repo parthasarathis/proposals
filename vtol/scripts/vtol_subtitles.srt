@@ -1,0 +1,23 @@
+1
+00:00:00,500 --> 00:00:15,000
+Welcome to PAGADEV DEEPTECH's proposal presentation for the Udyog VTOL Autonomous Aerial Platform under the IHFC IIT Delhi Commercialization Grant call for INR 1.90 Crore.
+
+2
+00:00:15,500 --> 00:00:37,000
+Imported COTS unmanned aircraft create severe cost burdens exceeding 20 Lakhs per unit and lock domestic users into vulnerable foreign supply chains. Udyog addresses this gap by converting an indigenous physical prototype into a DGCA compliant 2.5 kilogram payload demonstrator.
+
+3
+00:00:37,500 --> 00:00:52,800
+As demonstrated in our physical airframe testing, the platform features a lightweight composite structure, integrated control surface actuators, and shielded avionics packaging engineered for rapid field deployment.
+
+4
+00:00:53,000 --> 00:01:07,000
+Compared to closed proprietary UAVs, Udyog VTOL delivers over 60 percent maintenance cost savings through modular composite fabrication and direct DGCA type certification readiness.
+
+5
+00:01:07,500 --> 00:01:22,200
+Our 24 month roadmap spans four 6 month phases: moving from CAD optimization and structural bench validation to controlled flight trials and pilot ready commercial demonstrator manufacturing.
+
+6
+00:01:22,500 --> 00:01:36,500
+We request a total grant outlay of INR 1.90 Crore structured across equipment, manpower, and flight certification. All IHFC evaluation criteria are fully satisfied.
