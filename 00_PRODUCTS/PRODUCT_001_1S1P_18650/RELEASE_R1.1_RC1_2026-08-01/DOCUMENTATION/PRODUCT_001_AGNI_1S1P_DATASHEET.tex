@@ -1,0 +1,254 @@
+\documentclass[10pt,a4paper]{article}
+
+% --- ESSENTIAL PACKAGES ---
+\usepackage[margin=1.2cm,top=1.6cm,bottom=1.6cm]{geometry}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[table,xcdraw]{xcolor}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tcolorbox}
+\usepackage{hyperref}
+
+% --- PAGADEV PINK / PURPLE / BLUE COLOR PALETTE ---
+\definecolor{pagadevpurlpe}{RGB}{106, 27, 154}     % Deep Regal Purple
+\definecolor{pagadevpink}{RGB}{216, 27, 96}       % Vibrant Electric Pink
+\definecolor{pagadevblue}{RGB}{30, 136, 229}      % Bright Tech Blue
+\definecolor{pagadevdark}{RGB}{38, 24, 62}        % Dark Violet Body Text
+\definecolor{bglight}{RGB}{252, 248, 255}         % Soft Purple/Pink Tinted Background
+\definecolor{borderpink}{RGB}{240, 190, 215}      % Subtle Pink Border
+\definecolor{statusgreen}{RGB}{16, 185, 129}      % Modern Emerald Green
+
+% --- HYPERREF CONFIGURATION ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=pagadevpink,
+    urlcolor=pagadevblue,
+    pdftitle={1S1P 18650 Pagadev Product Datasheet},
+    pdfauthor={Pagadev Hardware Engineering}
+}
+
+% --- FANCY HEADER & FOOTER ---
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\color{gray}\small\sffamily SKU: SKU-BTL-1S1P-18650-R1.1 | R1.1\_RC1}
+\lhead{\color{pagadevpurlpe}\bfseries\small PAGADEV HARDWARE TECHNICAL DATASHEET}
+\rfoot{\color{gray}\small Page \thepage\ of 3}
+\lfoot{\color{gray}\small Confidential -- Official Pagadev Product Specification}
+\renewcommand{\headrulewidth}{0.8pt}
+\renewcommand{\footrulewidth}{0.5pt}
+
+% --- SECTION TYPOGRAPHY ---
+\titleformat{\section}
+  {\color{pagadevpurlpe}\normalfont\Large\bfseries}
+  {\thesection}{0.8em}{}[\color{pagadevpink}\titlerule]
+\titleformat{\subsection}
+  {\color{pagadevblue}\normalfont\large\bfseries}
+  {\thesubsection}{0.8em}{}
+
+\begin{document}
+
+% ==========================================
+% PAGE 1: OVERVIEW, 3D MODELS & BOM
+% ==========================================
+
+% --- HERO HEADER BLOCK WITH PAGADEV LOGO ---
+\begin{tcolorbox}[colback=pagadevpurlpe,colframe=pagadevpurlpe,arc=2mm,boxrule=0pt,top=6pt,bottom=6pt,left=8pt,right=8pt]
+\begin{minipage}[c]{0.22\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=2.2cm,keepaspectratio]{pagadev_logo_clean.png}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.75\linewidth}
+\begin{tabularx}{\linewidth}{X r}
+{\huge\bfseries\color{white} 1S1P 18650 HOLDER} & \textbf{\color{pagadevpink}SKU NO:} \texttt{\color{white}SKU-BTL-1S1P-18650-R1.1} \\
+{\large\color{bglight} 1S1P 18650 Cell Holder \& Switch Breakout} & \textbf{\color{pagadevpink}REVISION:} \color{white}R1.1\_RC1 \\
+\textbf{\color{bglight}PART NUMBER:} \texttt{\color{white}PRODUCT\_001\_1S1P\_18650} & \textbf{\color{pagadevpink}DATE:} \color{white}July 16, 2026 \\
+\end{tabularx}
+\end{minipage}
+\end{tcolorbox}
+
+\vspace{0.1cm}
+
+% --- PRODUCT OVERVIEW & QUICK SPECS ---
+\noindent
+\begin{minipage}[t]{0.56\linewidth}
+\section{Product Overview \& Working}
+The \textbf{1S1P 18650 Battery Holder} (\texttt{PRODUCT\_001\_1S1P\_18650}) is a commercial-grade Pagadev single-cell (1S1P) 18650 battery holder breakout PCB. It holds a standard 18650 cell securely and routes power directly to output headers via an integrated \textbf{CHARGE / LOAD} switch.
+
+\subsection{How It Works}
+\begin{itemize}[leftmargin=*,itemsep=1.5pt,topsep=1pt]
+    \item \textbf{Power Input:} Insert any 18650 Li-Ion cell into the clip (\texttt{BH-18650-B6AA008}).
+    \item \textbf{Mode Switch:} Slide the 1P2T switch (\texttt{SS-12D10-G050}) to toggle routing between \textbf{CHRG} and \textbf{LOAD} headers.
+    \item \textbf{Power Output:} Plug 2.54mm JST-XH harnesses into \texttt{J1}/\texttt{J3} to power microcontrollers.
+    \item \textbf{Visual Status:} Red LED (\texttt{PWR}) lights up to indicate active power.
+\end{itemize}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.41\linewidth}
+\section{Quick Specifications}
+\begin{tcolorbox}[colback=bglight,colframe=pagadevpink,arc=2mm,boxrule=1pt,top=2pt,bottom=2pt,left=3pt,right=3pt]
+\small
+\begin{tabular}{l l}
+\textbf{SKU No:} & \texttt{SKU-BTL-1S1P-18650-R1.1} \\
+\textbf{Product Type:} & Passive Battery Holder \\
+\textbf{Nominal Voltage:} & 3.7V DC (Li-Ion) \\
+\textbf{Operating Range:} & 3.0V -- 4.2V DC \\
+\textbf{Max Switch Rating:} & 3.0 A Continuous \\
+\textbf{Cell Compatibility:} & 18650 Li-Ion Cell \\
+\textbf{PCB Dimensions:} & 77.0 $\times$ 21.0 mm \\
+\textbf{Substrate Thickness:} & 1.6 mm FR4 \\
+\textbf{Copper Foil Weight:} & 1 oz (35 $\mu$m) \\
+\textbf{Output Headers:} & JST-XH 2-Pin (2.54mm) \\
+\textbf{Mode Switch:} & 1P2T Slide Switch \\
+\textbf{Operating Temp:} & -20$^\circ$C to +70$^\circ$C \\
+\end{tabular}
+\end{tcolorbox}
+\end{minipage}
+
+\vspace{0.1cm}
+
+% --- 3D MODEL PREVIEW SECTION ---
+\section{3D Physical Model Renders}
+
+\begin{figure}[h!]
+\centering
+\begin{minipage}[b]{0.48\linewidth}
+\centering
+\begin{tcolorbox}[colback=white,colframe=borderpink,arc=2mm,boxrule=0.8pt,top=2pt,bottom=2pt,left=2pt,right=2pt]
+\includegraphics[width=\linewidth,height=3.4cm,keepaspectratio]{3d_model_1.png}
+\end{tcolorbox}
+\caption{\small 3D Isometric View -- Top Assembly Render}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.48\linewidth}
+\centering
+\begin{tcolorbox}[colback=white,colframe=borderpink,arc=2mm,boxrule=0.8pt,top=2pt,bottom=2pt,left=2pt,right=2pt]
+\includegraphics[width=\linewidth,height=3.4cm,keepaspectratio]{3d_model_2.png}
+\end{tcolorbox}
+\caption{\small 3D Perspective Render -- Component Layout View}
+\end{minipage}
+\end{figure}
+
+\vspace{0.1cm}
+
+% --- BILL OF MATERIALS TABLE WITH PROCUREMENT LINKS ---
+\section{Bill of Materials (BOM) \& Purchase Links}
+The table below specifies all components mounted on the board alongside direct purchase links:
+
+\vspace{0.1cm}
+{\small
+\rowcolors{2}{bglight}{white}
+\begin{tabularx}{\linewidth}{c c l X l c c}
+\hline
+\rowcolor{pagadevpurlpe} \color{white}\textbf{\#} & \color{white}\textbf{Qty} & \color{white}\textbf{Designators} & \color{white}\textbf{Description / Footprint} & \color{white}\textbf{MPN / Device} & \color{white}\textbf{Supplier} & \color{white}\textbf{Direct Purchase Link} \\
+\hline
+1 & 1 & 18650 & 18650 Battery Holder SMD & BH-18650-B6AA008 & Quartz & \href{https://quartzcomponents.com/products/18650-smd-smt-high-quality-single-battery-holder/}{\color{pagadevpink}\textbf{Buy at Quartz}} \\
+2 & 3 & CHRG, J1, J3 & JST-XH 2-Pin Male Header & B-2100S02P-A110 & Ktron & \href{https://www.ktron.in/product/2pin-jst-xh-male-connector/}{\color{pagadevpink}\textbf{Buy at Ktron}} \\
+3 & 1 & LOAD/CHRG & 1P2T Slide Switch 3A & SS-12D10-G050 & Ktron & \href{https://www.ktron.in/product/slide-switch-1p2t-3a-straight/}{\color{pagadevpink}\textbf{Buy at Ktron}} \\
+4 & 1 & PWR & Red SMD LED 0805 & NCD0805G1 & Ktron & \href{https://www.ktron.in/product/smd-green-led-0805-hsxlight/}{\color{pagadevpink}\textbf{Buy at Ktron}} \\
+5 & 1 & R1 & Resistor 220\,$\Omega$ 5\% 1206 & SCR1206J220R & Quartz & \href{https://quartzcomponents.com/products/220-ohm-1206-package-1-4w-smd-resistor-5-tolerance-pack-of-20-pieces/}{\color{pagadevpink}\textbf{Buy at Quartz}} \\
+\hline
+\end{tabularx}
+}
+
+\clearpage
+
+% ==========================================
+% PAGE 2: FULL-PAGE SCHEMATIC & PCB LAYOUT
+% ==========================================
+\section{Full-Page Circuit Schematic Diagram}
+
+\begin{figure}[h!]
+\centering
+\begin{tcolorbox}[colback=white,colframe=pagadevpurlpe,arc=3mm,boxrule=1.2pt,top=4pt,bottom=4pt,left=4pt,right=4pt]
+\includegraphics[width=\linewidth,height=10.0cm,keepaspectratio]{schematic_preview.png}
+\end{tcolorbox}
+\caption{\small Full Circuit Schematic Diagram (\texttt{Schematic\_1s1p\_R1.0})}
+\end{figure}
+
+\vspace{0.2cm}
+
+\section{Full PCB Board Layout \& Mechanical Drawing}
+
+\begin{figure}[h!]
+\centering
+\begin{tcolorbox}[colback=white,colframe=pagadevblue,arc=3mm,boxrule=1.2pt,top=4pt,bottom=4pt,left=4pt,right=4pt]
+\includegraphics[width=\linewidth,height=9.0cm,keepaspectratio]{pcb_preview.png}
+\end{tcolorbox}
+\caption{\small PCB Layout Top/Bottom Layers \& Outline Drawing (\texttt{PCB\_Drawing\_1s1p\_R1.1\_RC1})}
+\end{figure}
+
+\clearpage
+
+% ==========================================
+% PAGE 3: MANUFACTURING CPL, GERBERS & FREEZE AUDIT
+% ==========================================
+
+% --- COMPONENT PLACEMENT LIST (CPL) CENTROID DATA ---
+\section{Component Placement \& Centroid Data (CPL)}
+Precise X/Y centroid positioning and rotation data for automated SMT Pick-and-Place machinery:
+
+\vspace{0.1cm}
+{\small
+\rowcolors{2}{bglight}{white}
+\begin{tabularx}{\linewidth}{l l X c c c c c}
+\hline
+\rowcolor{pagadevpurlpe} \color{white}\textbf{Designator} & \color{white}\textbf{Device MPN} & \color{white}\textbf{Footprint} & \color{white}\textbf{Mid X} & \color{white}\textbf{Mid Y} & \color{white}\textbf{Layer} & \color{white}\textbf{Rotation} & \color{white}\textbf{SMD} \\
+\hline
+18650 & BH-18650-B6AA008 & BAT-SMD\_BH-18650-B6AA008 & 56.06\,mm & 70.90\,mm & Bottom (B) & 180$^\circ$ & Yes \\
+CHRG & B-2100S02P-A110 & HDR-TH\_2P-P2.54-V-M-1 & 97.97\,mm & 62.36\,mm & Top (T) & 270$^\circ$ & No \\
+J1 & B-2100S02P-A110 & HDR-TH\_2P-P2.54-V-M-1 & 6.28\,mm & 79.81\,mm & Top (T) & 0$^\circ$ & No \\
+J3 & B-2100S02P-A110 & HDR-TH\_2P-P2.54-V-M-1 & 6.26\,mm & 75.02\,mm & Top (T) & 0$^\circ$ & No \\
+LOAD/CHRG & SS-12D10-G050 & SW-TH\_SS-12D10-G050 & 9.97\,mm & 62.27\,mm & Top (T) & 180$^\circ$ & No \\
+PWR & NCD0805G1 & LED0805-R-RD & 11.22\,mm & 78.60\,mm & Bottom (B) & 90$^\circ$ & Yes \\
+R1 & SCR1206J220R & R1206 & 9.92\,mm & 68.68\,mm & Bottom (B) & 90$^\circ$ & Yes \\
+\hline
+\end{tabularx}
+}
+
+\vspace{0.4cm}
+
+% --- FABRICATION SPECIFICATIONS ---
+\section{PCB Fabrication Specs \& Gerber Package}
+
+\begin{tcolorbox}[colback=bglight,colframe=pagadevblue,arc=2mm,boxrule=1pt]
+\small
+\begin{tabularx}{\linewidth}{X l}
+\textbf{Gerber Archive Path:} & \texttt{RELEASE\_R1.1\_RC1\_2026-08-01/FABRICATION/Gerber\_1s1p\_R1.1\_RC1.zip} \\
+\textbf{Layer Files Included:} & \texttt{.GTL} (Top Cu), \texttt{.GBL} (Bottom Cu), \texttt{.GTO} (Top Silk), \texttt{.GBO} (Bot Silk), \texttt{.GKO} (Outline) \\
+\textbf{Drill Files Included:} & \texttt{Drill\_PTH\_Through.DRL}, \texttt{Drill\_NPTH\_Through.DRL} \\
+\textbf{E-Test Verification:} & \texttt{FlyingProbeTesting.json} included for 100\% netlist verification \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.4cm}
+
+% --- DESIGN FREEZE AUDIT STATUS ---
+\section{Design Freeze Sign-Off \& Quality Matrix}
+
+\begin{tcolorbox}[colback=white,colframe=pagadevpurlpe,arc=2mm,boxrule=1pt]
+\begin{tabularx}{\linewidth}{X c l}
+\textbf{Engineering Audit Checkpoint} & \textbf{Status} & \textbf{Verification Path / Artifact} \\
+\hline
+1. Schematic Vector PDF \& ERC Check & \color{statusgreen}\textbf{VERIFIED} & \texttt{DOCUMENTATION/Schematic\_1s1p.pdf} \\
+2. PCB Layout \& DRC 0-Errors Check & \color{statusgreen}\textbf{VERIFIED} & \texttt{DOCUMENTATION/PCB\_Drawing\_R1.1\_RC1.pdf} \\
+3. Fabrication Package (Gerbers + Drill) & \color{statusgreen}\textbf{VERIFIED} & \texttt{FABRICATION/Gerber\_1s1p\_R1.1\_RC1.zip} \\
+4. SMT Assembly Assets (BOM \& Centroid) & \color{statusgreen}\textbf{VERIFIED} & \texttt{ASSEMBLY/BOM\_1s1p\_R1.1\_RC1.xlsx} \\
+5. Mechanical STEP/STL Integration & \color{statusgreen}\textbf{VERIFIED} & \texttt{MECHANICAL/1s1p\_R1.1\_RC1.step} \\
+6. Source EDA Project Archive & \color{statusgreen}\textbf{VERIFIED} & \texttt{SOURCE/1s1p\_R1.1\_RC1.epro2} \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.4cm}
+\begin{center}
+\small\color{gray}
+--- End of Technical Datasheet --- \\
+Pagadev Official Hardware Repository: \texttt{PRODUCT\_001\_1S1P\_18650}
+\end{center}
+
+\end{document}

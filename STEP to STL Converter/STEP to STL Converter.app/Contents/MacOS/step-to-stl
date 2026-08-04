@@ -1,0 +1,11 @@
+#!/bin/sh
+APP_RESOURCES="$(cd "$(dirname "$0")/../Resources" && pwd)"
+if [ -x /usr/local/bin/python3 ]; then
+  PYTHON_BIN=/usr/local/bin/python3
+elif [ -x /Library/Frameworks/Python.framework/Versions/3.7/bin/python3 ]; then
+  PYTHON_BIN=/Library/Frameworks/Python.framework/Versions/3.7/bin/python3
+else
+  osascript -e 'display alert "STEP to STL Converter" message "A Python installation with Tkinter is required." as critical'
+  exit 1
+fi
+exec "$PYTHON_BIN" "$APP_RESOURCES/app.py" "$@"
